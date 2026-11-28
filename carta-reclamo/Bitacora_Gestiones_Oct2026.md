@@ -196,6 +196,8 @@ RUC 20613312448 · Marca **UNIVERSAL COLORS** (Pinturas, Acabados en General y C
 |---|---|
 | 20/11/2026 | **Acuerdo de Adhesión FORMALIZADO**: firmado digitalmente por el Director de la DCEME, Neal Martín Maura Gonzales (19:03). |
 
+**25–28/11/2026:** Cassarino **no figura** en el listado oficial actualizado al 26/11, y la plataforma no permite registrar fichas. Los correos del 23/11 y 25/11 no tuvieron respuesta. Se prepara la **queja por defecto de tramitación** (Carta N.° 28112026-1, 6 folios), para presentarla ya.
+
 **Para tener en cuenta:** Cassarino ya puede registrar y gestionar sus fichas, en los últimos 10 días de cada mes. Aplicarle la misma matriz de cumplimiento que a Bartek (numeral 8.6 de la Directiva 004-2023 y revisión diaria de la bandeja de la Plataforma de los CEAM). Para el caso MOBIS, es una prueba más de que PERÚ COMPRAS sigue formalizando acuerdos mientras el de Bartek (firmado el 31/07) sigue pendiente.
 
 ## 5. OTROS
