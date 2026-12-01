@@ -1,7 +1,7 @@
 **BITÁCORA DE GESTIONES**
 **Cartas y reclamos ante entidades públicas – octubre de 2026**
 
-Actualizada al 23 de noviembre de 2026
+Actualizada al 1 de diciembre de 2026
 
 ---
 
@@ -187,6 +187,8 @@ Firma: Richard Saldaña Ávalos (Licitaciones) · Correo: licitaciones@forestale
 - **23/11/2026:** la plataforma aún no permite subsanar ni registrar fichas (tampoco en Cassarino). Se envía un correo a acreditacionrm@perucompras.gob.pe pidiendo: (1) habilitar las 22 fichas MOBIS para el periodo de ofertas del 01 al 09/12; (2) habilitar la subsanación de SQP-MIKROVAL antes del 30/11. **01/12:** verificar con un proveedor que MOBIS sea visible; si no lo es, enviar un escrito por mesa de partes.
 - **25/11/2026 – Listado oficial de Acuerdos de Adhesión (1,435 registros, 167 representantes):** Bartek figura **solo con DELISOYA** (Aceite vegetal). **No figuran** MOBIS (5 categorías), SQP-MIKROVAL ni SRB, aunque están en el Anexo del acuerdo formalizado el 20/11. **Cassarino no figura.** Probablemente por eso no se habilitan las fichas. Se pide a la DCEME que corrija el listado y la plataforma. **28/11/2026:** el listado **actualizado al 26/11** sigue mostrando solo DELISOYA, y no hay respuesta a los correos. Se prepara la ampliación de la queja, pero **se decide bajar el tono**: en su lugar se envía una **carta informativa a la DCEME** (Carta N.° 28112026-1, 6 folios), que informa que a la fecha no se puede hacer nada, expresa preocupación y pide corregir el registro. La ampliación queda como respaldo si no hay respuesta. Igual criterio para Cassarino.
 - Queja (Exp. 2026-0009479) y OCI (Exp. 2026-0009847): el objetivo principal se cumplió. Queda pendiente el pedido de un periodo extraordinario.
+
+**01/12/2026: CORREGIDO.** El listado oficial ya muestra a SERVICIOS BARTEK E.I.R.L. con las **8 categorías**: DELISOYA, MOBIS (silla fija, silla giratoria, butacas para auditorio, butaca para espera y silla plegable), SQP-MIKROVAL (desinfectantes) y SRB (neumáticos para vehículos pesados). La ampliación de la queja **ya no es necesaria**. Pendiente: confirmar con un proveedor que MOBIS se vea en el periodo del 01 al 09/12, y subsanar SQP-MIKROVAL en el próximo periodo habilitado (últimos 10 días de diciembre) si la plataforma no lo permite antes.
 
 ## 4-B. CASSARINO GROUP S.A.C.S. – Acuerdo de Adhesión
 
