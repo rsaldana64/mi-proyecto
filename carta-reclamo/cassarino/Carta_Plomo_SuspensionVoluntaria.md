@@ -1,0 +1,41 @@
+Lima, \_\_\_\_ de diciembre de 2026
+
+**CARTA N.° \_\_\_\_\_\_\_\_-CASSARINO GROUP S.A.C.S.**
+
+Señor
+**NEAL MARTÍN MAURA GONZALES**
+Director de la Dirección de Compras Electrónicas y Modalidades Eficientes – DCEME
+Central de Compras Públicas – **PERÚ COMPRAS**
+Presente.–
+
+**ASUNTO:** Solicitud de suspensión voluntaria de Fichas-Producto de Pintura Arquitectónica – Acuerdo Marco EXT-CE-2024-12 – Marca UNIVERSAL COLORS.
+
+**REFERENCIA:** Comunicado de PERÚ COMPRAS del 30/11/2026 (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182).
+
+De nuestra consideración:
+
+**CASSARINO GROUP S.A.C.S.**, con RUC N.° **20613312448**, representante de la marca **UNIVERSAL COLORS**, representada por **JESÚS NOÉ SÁNCHEZ SILVA**, identificado con DNI N.° **08694951**, en atención al comunicado de la referencia, informa que el fabricante de nuestra marca se encuentra gestionando la documentación exigida por el D.S. N.° 007-2025-SA (autorización sanitaria, acreditación de la concentración de plomo y proyecto de etiqueta ante la DIGESA), la cual **no estará disponible al 04/12/2026**.
+
+En ese sentido, y en ejercicio de la facultad prevista en el **literal b) del numeral 8.5.1 de la Directiva N.° 004-2023-PERÚ COMPRAS**, solicitamos la **suspensión voluntaria** de las siguientes Fichas-Producto de la categoría **Pintura Arquitectónica**, hasta que presentemos la documentación completa:
+
+| Ficha | Producto |
+|---|---|
+| 1909641 | UNIESMALTE GLOSS – Negro – 1 gl |
+| 1910274 | UNIESMALTE GLOSS – Blanco – 1 gl |
+| 2040171 | ESMALTE UNIVERSAL SATINADO PC – Blanco – 1 gl |
+| 2040198 | ESMALTE UNIVERSAL SATINADO PC – Negro – 1 gl |
+
+Una vez obtenida la autorización sanitaria y los demás documentos, los remitiremos por esta Mesa de Partes y solicitaremos la **reactivación** de las fichas.
+
+Agradecemos de antemano su atención.
+
+Atentamente,
+
+&nbsp;
+
+&nbsp;
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+**JESÚS NOÉ SÁNCHEZ SILVA**
+DNI N.° 08694951 · Representante legal
+**CASSARINO GROUP S.A.C.S.** – RUC N.° 20613312448
