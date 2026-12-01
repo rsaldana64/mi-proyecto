@@ -202,6 +202,17 @@ RUC 20613312448 · Marca **UNIVERSAL COLORS** (Pinturas, Acabados en General y C
 
 **01/12/2026: CORREGIDO.** El listado oficial actualizado al 30/11/2026 ya muestra a CASSARINO GROUP SACS con UNIVERSAL COLORS en sus **3 categorías** (pintura arquitectónica, pintura vial y base). Pendiente: registrar fichas en el próximo periodo habilitado (22 al 31/12/2026).
 
+**⚠️ 30/11/2026 – Comunicado de PERÚ COMPRAS sobre plomo en pinturas (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182), para el Acuerdo Marco EXT-CE-2024-12:** los representantes de marca deben presentar, **por la Mesa de Partes de PERÚ COMPRAS**:
+1. La **autorización sanitaria** del producto, emitida por DIGESA.
+2. La documentación que acredite la **concentración de plomo**.
+3. El **proyecto de etiqueta** presentado ante DIGESA.
+
+Si corresponde, también la autorización de agotamiento de existencias.
+
+**Plazos:** **Pintura arquitectónica, 04/12/2026**; Pintura vial, 04/06/2027. El comunicado no menciona la categoría Base.
+
+Al momento de la entrega, los proveedores deben acreditar el límite de plomo del lote con un protocolo o certificado de análisis.
+
 **Para tener en cuenta:** Cassarino ya puede registrar y gestionar sus fichas, en los últimos 10 días de cada mes. Aplicarle la misma matriz de cumplimiento que a Bartek (numeral 8.6 de la Directiva 004-2023 y revisión diaria de la bandeja de la Plataforma de los CEAM). Para el caso MOBIS, es una prueba más de que PERÚ COMPRAS sigue formalizando acuerdos mientras el de Bartek (firmado el 31/07) sigue pendiente.
 
 ## 5. OTROS
