@@ -210,6 +210,21 @@ RUC 20613312448 · Marca **UNIVERSAL COLORS** (Pinturas, Acabados en General y C
 
 ---
 
+## 5-B. COMUNICADO DE PERÚ COMPRAS DEL 20/11/2026 (18:23) – SUSPENSIÓN HASTA EL 31/01/2027
+
+Para los CEAM de bienes cuya vigencia culmina el **31/01/2027**:
+1. **Se suspenden las solicitudes de acreditación** de representantes de marca, desde el 20/11/2026 hasta el 31/01/2027.
+2. **Se suspende el registro de nuevas Fichas-producto** hasta el 31/01/2027, **excepto** en EXT-CE-2024-2 (equipos multimedia), EXT-CE-2024-14 (luminarias), EXT-CE-2024-17 (bebidas no alcohólicas) y **EXT-CE-2024-18 (cereales, aceite y grasas, azúcares y menestras)**.
+
+**Efecto en nuestros casos:**
+- **Cassarino (Pinturas, EXT-CE-2024-12):** no podrá registrar fichas nuevas hasta el 31/01/2027.
+- **Bartek – SQP-MIKROVAL (EXT-CE-2024-3):** la subsanación de las 3 fichas observadas probablemente quede en suspenso. Hay que consultar a la DCEME.
+- **Bartek – MOBIS (EXT-CE-2025-11):** las 22 fichas ya ofertadas no son nuevas, así que pueden ofertarse. Las fichas nuevas, en cambio, quedan suspendidas.
+- **Bartek – DELISOYA (EXT-CE-2024-18):** está **exceptuado**: se pueden registrar fichas nuevas (por ejemplo, la mezcla de aceites, si tiene registro sanitario).
+- **ABS – CAMPECHANO (EXT-CE-2024-18):** la reconsideración sigue su trámite; vigilar si la suspensión de acreditaciones la afecta. Su catálogo está exceptuado del registro de fichas.
+- **DAXSA:** cualquier nueva solicitud de acreditación queda suspendida hasta el 31/01/2027.
+- Desde el 01/02/2027 vienen nuevos catálogos o extensiones: estar atentos a los comunicados por si exigen nuevas acreditaciones o acuerdos.
+
 ## 5-A. ESTADO AL 03/11/2026 – NADIE RESPONDIÓ
 
 - **MOBIS:** la Jefatura no resolvió la queja (Exp. 2026-0009479; vencía el 29/10) y el periodo de ofertas del 01 al 09/11 ya empezó. Se prepara la **Carta 03112026-1**, dirigida a la **Contraloría con atención al OCI de Perú Compras** (17 folios). Se presenta por la mesa de partes virtual de la Contraloría, no por la de Perú Compras, porque el OCI depende de la Contraloría.
