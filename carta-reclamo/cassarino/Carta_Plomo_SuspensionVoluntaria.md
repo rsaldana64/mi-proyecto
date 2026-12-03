@@ -15,7 +15,7 @@ Presente.–
 
 De nuestra consideración:
 
-**CASSARINO GROUP S.A.C.S.**, con RUC N.° **20613312448**, representante de la marca **UNIVERSAL COLORS**, representada por **JESÚS NOÉ SÁNCHEZ SILVA**, identificado con DNI N.° **08694951**, en atención al comunicado de la referencia, informa que el fabricante de nuestra marca se encuentra gestionando la documentación exigida por el D.S. N.° 007-2025-SA (autorización sanitaria, acreditación de la concentración de plomo y proyecto de etiqueta ante la DIGESA), la cual **no estará disponible al 04/12/2026**.
+**CASSARINO GROUP S.A.C.S.**, con RUC N.° **20613312448**, representante de la marca **UNIVERSAL COLORS**, representada por **JESÚS NOÉ SÁNCHEZ SILVA**, identificado con DNI N.° **08694951**, en atención al comunicado de la referencia, informa que el fabricante de nuestra marca **aún no cuenta** con la documentación exigida por el D.S. N.° 007-2025-SA (autorización sanitaria, acreditación de la concentración de plomo y proyecto de etiqueta presentado ante la DIGESA), por lo que **no podremos presentarla al 04/12/2026**.
 
 En ese sentido, y en ejercicio de la facultad prevista en el **literal b) del numeral 8.5.1 de la Directiva N.° 004-2023-PERÚ COMPRAS**, solicitamos la **suspensión voluntaria** de las siguientes Fichas-Producto de la categoría **Pintura Arquitectónica**, hasta que presentemos la documentación completa:
 
@@ -26,7 +26,7 @@ En ese sentido, y en ejercicio de la facultad prevista en el **literal b) del nu
 | 2040171 | ESMALTE UNIVERSAL SATINADO PC – Blanco – 1 gl |
 | 2040198 | ESMALTE UNIVERSAL SATINADO PC – Negro – 1 gl |
 
-Una vez obtenida la autorización sanitaria y los demás documentos, los remitiremos por esta Mesa de Partes y solicitaremos la **reactivación** de las fichas.
+Mientras dure la suspensión, nuestra marca no ofertará estos productos. Una vez obtenida la autorización sanitaria y los demás documentos, los remitiremos por esta Mesa de Partes y solicitaremos la **reactivación** de las fichas.
 
 Agradecemos de antemano su atención.
 
