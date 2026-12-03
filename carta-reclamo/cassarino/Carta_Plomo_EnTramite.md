@@ -1,16 +1,17 @@
-Lima, \_\_\_\_ de diciembre de 2026
+Lima, 3 de diciembre de 2026
 
-**CARTA N.° \_\_\_\_\_\_\_\_-CASSARINO GROUP S.A.C.S.**
+**CARTA N.° 03122026-1-CASSARINO GROUP S.A.C.S.**
 
 Señor
 **NEAL MARTÍN MAURA GONZALES**
 Director de la Dirección de Compras Electrónicas y Modalidades Eficientes – DCEME
 Central de Compras Públicas – **PERÚ COMPRAS**
+Av. República de Panamá N.° 3629, San Isidro, Lima
 Presente.–
 
 **ASUNTO:** Presentación de documentación sobre contenido de plomo – Pintura Arquitectónica – Acuerdo Marco EXT-CE-2024-12 – Marca UNIVERSAL COLORS.
 
-**REFERENCIA:** Comunicado de PERÚ COMPRAS del 30/11/2026 (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182).
+**REFERENCIA:** Comunicado N.° 75-2026 de PERÚ COMPRAS, del 30/11/2026 (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182).
 
 De nuestra consideración:
 
@@ -28,14 +29,13 @@ De nuestra consideración:
 **2.** Adjuntamos la documentación disponible a la fecha:
 - \[Informe de ensayo / certificado de análisis de contenido de plomo, si lo hubiera\] (Anexo 2).
 - \[Cargo del proyecto de etiqueta presentado ante la DIGESA, si lo hubiera\] (Anexo 3).
+- \[Autorización para el agotamiento de existencias, si corresponde y se hubiera obtenido\] (Anexo 4).
 
 **3.** Nos comprometemos a remitir por esta Mesa de Partes la **autorización sanitaria** en cuanto sea emitida por la DIGESA.
 
 Solicitamos a su Dirección **tener por presentada** la presente información dentro del plazo establecido y considerar que los trámites se encuentran **en curso ante la autoridad sanitaria**.
 
 Atentamente,
-
-&nbsp;
 
 &nbsp;
 

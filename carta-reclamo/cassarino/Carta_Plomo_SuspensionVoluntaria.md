@@ -1,16 +1,17 @@
-Lima, \_\_\_\_ de diciembre de 2026
+Lima, 3 de diciembre de 2026
 
-**CARTA N.° \_\_\_\_\_\_\_\_-CASSARINO GROUP S.A.C.S.**
+**CARTA N.° 03122026-1-CASSARINO GROUP S.A.C.S.**
 
 Señor
 **NEAL MARTÍN MAURA GONZALES**
 Director de la Dirección de Compras Electrónicas y Modalidades Eficientes – DCEME
 Central de Compras Públicas – **PERÚ COMPRAS**
+Av. República de Panamá N.° 3629, San Isidro, Lima
 Presente.–
 
 **ASUNTO:** Solicitud de suspensión voluntaria de Fichas-Producto de Pintura Arquitectónica – Acuerdo Marco EXT-CE-2024-12 – Marca UNIVERSAL COLORS.
 
-**REFERENCIA:** Comunicado de PERÚ COMPRAS del 30/11/2026 (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182).
+**REFERENCIA:** Comunicado N.° 75-2026 de PERÚ COMPRAS, del 30/11/2026 (D.S. N.° 007-2025-SA, Reglamento de la Ley N.° 31182).
 
 De nuestra consideración:
 
@@ -30,8 +31,6 @@ Una vez obtenida la autorización sanitaria y los demás documentos, los remitir
 Agradecemos de antemano su atención.
 
 Atentamente,
-
-&nbsp;
 
 &nbsp;
 
