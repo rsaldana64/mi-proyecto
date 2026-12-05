@@ -1,7 +1,7 @@
 **BITÁCORA DE GESTIONES**
 **Cartas y reclamos ante entidades públicas – octubre de 2026**
 
-Actualizada al 1 de diciembre de 2026
+Actualizada al 5 de diciembre de 2026
 
 ---
 
@@ -15,6 +15,7 @@ Actualizada al 1 de diciembre de 2026
 | ABS Bienes & Servicios | Acreditación marca CAMPECHANO | Perú Compras – DCEME | Exp. 2026-0005612 · Formato 216-2026-ARM | NO ACREDITADO → **reconsideración presentada (Exp. 2026-0010368, 19/11)** | Resolución ~05/01/2027 |
 | ABS Bienes & Servicios | Deuda Municipalidad de Huacho (S/ 5,223.39) | Alcalde, OCI, Defensoría, Contraloría, Perú Compras | Ver sección 3 | En trámite. Perú Compras lo remitió a la Contraloría (Oficio 6464-2026, 19/10) | **05/11/2026** (plazo del Alcalde ante la Defensoría) |
 | Importadora DAXSA | Confirmación de acreditación FD FORESTALES DAXSA | Perú Compras – DCEME | **S-2026-47807** · Reiteración **2026-48184** | Reiteración presentada el 26/10 | ~02/11/2026 |
+| Cassarino Group | Plomo en pinturas: Pintura Arquitectónica (UNIVERSAL COLORS) | Perú Compras – DCEME | **Exp. 2026-0010917** (Carta 03122026-1) | Presentada el 04/12: pide ampliación de plazo y suspensión voluntaria de 4 fichas | Pintura Vial: **04/06/2027** |
 
 ---
 
@@ -216,6 +217,12 @@ Si corresponde, también la autorización de agotamiento de existencias.
 **Plazos:** **Pintura arquitectónica, 04/12/2026**; Pintura vial, 04/06/2027. El comunicado no menciona la categoría Base.
 
 Al momento de la entrega, los proveedores deben acreditar el límite de plomo del lote con un protocolo o certificado de análisis.
+
+**03/12/2026:** la fábrica informa que **no tiene ningún documento**. La situación es general en el sector: faltan laboratorios acreditados con la metodología de ensayo, no está claro el tratamiento de los colores y muchas solicitudes ante la DIGESA siguen sin respuesta. El gremio pidió a las autoridades ampliar los plazos.
+
+**04/12/2026 (19:57): Carta N.° 03122026-1 PRESENTADA** por la Mesa de Partes Digital de PERÚ COMPRAS, **Expediente N.° 2026-0010917** (1 folio). La carta informa la situación del sector, pide **evaluar una ampliación del plazo** en coordinación con la DIGESA y, mientras tanto, solicita la **suspensión voluntaria** (num. 8.5.1 b) de la Directiva 004-2023) de las fichas 1909641, 1910274, 2040171 y 2040198 de Pintura Arquitectónica. Se compromete a no ofertarlas y a pedir su reactivación al presentar los documentos, o a dejar sin efecto la suspensión si se amplía el plazo. **Pendiente:**
+- Vigilar si PERÚ COMPRAS amplía el plazo o suspende las fichas.
+- Que la fábrica inicie ya el trámite ante la DIGESA, también para la **Pintura Vial (plazo: 04/06/2027)**.
 
 **Para tener en cuenta:** Cassarino ya puede registrar y gestionar sus fichas, en los últimos 10 días de cada mes. Aplicarle la misma matriz de cumplimiento que a Bartek (numeral 8.6 de la Directiva 004-2023 y revisión diaria de la bandeja de la Plataforma de los CEAM). Para el caso MOBIS, es una prueba más de que PERÚ COMPRAS sigue formalizando acuerdos mientras el de Bartek (firmado el 31/07) sigue pendiente.
 
