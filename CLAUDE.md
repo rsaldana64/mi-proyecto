@@ -1,6 +1,6 @@
 # Instrucciones para Claude – Proyecto de Richard Saldaña Ávalos
 
-Este repositorio reúne las cartas, reclamos y gestiones ante entidades públicas del Perú (sobre todo PERÚ COMPRAS) de varias empresas, y el trabajo comercial de la marca DELISOYA. **Antes de empezar, lee `README.md` y la bitácora `carta-reclamo/Bitacora_Gestiones_Oct2026.md`**: ahí está el estado de cada caso.
+Este repositorio reúne las cartas, reclamos y gestiones ante entidades públicas del Perú (sobre todo PERÚ COMPRAS) de varias empresas, y el trabajo comercial de la marca DELISOYA. **Antes de empezar, lee `README.md` y la bitácora `carta-reclamo/Bitacora_Gestiones_Oct2026.md`**: ahí está el estado de cada caso. Para trabajo SEACE (proyecto 2), lee además `seace/BITACORA_SEACE.md` completa antes de proponer o correr nada, y anota al final lo hecho (fecha, producto, qué salió nuevo).
 
 Responde siempre en español, de forma clara y directa. No hagas demasiadas preguntas: si hay un valor razonable por defecto, úsalo y dilo.
 

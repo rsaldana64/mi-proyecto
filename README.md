@@ -13,6 +13,7 @@
 | `carta-reclamo/daxsa/` · `forestales/` | DAXSA y Forestales Daxsa (AGRO RURAL). |
 | `carta-reclamo/anexos*/` | Capturas, oficios y anexos de cada caso. |
 | `delisoya/` | DELISOYA: calculadora de precios, plantilla de carta de originalidad, carta a logística, requisitos de entrega, modelos de DJ, registro de cartas y conciliación Estado vs. Bartek. |
+| `seace/` | Proyecto 2 – SEACE: `BITACORA_SEACE.md` (copia al 10/12/2026; reglas 0–35, productos, radares). Los programas y maestros viven en la PC (DESKTOP-FTUKF06); aquí solo la bitácora. |
 
 ## Casos abiertos (resumen al 10/12/2026)
 
@@ -24,4 +25,4 @@
 
 ## Cómo continuar en una sesión nueva
 
-Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"Lee el README, CLAUDE.md y la bitácora, y continuemos"*.
+Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"Lee el README, CLAUDE.md y la bitácora, y continuemos"*. Para SEACE: *"Lee `seace/BITACORA_SEACE.md` completa (reglas 0–35) y continuemos con [producto]"*; correr programas requiere una sesión con acceso a la PC.
