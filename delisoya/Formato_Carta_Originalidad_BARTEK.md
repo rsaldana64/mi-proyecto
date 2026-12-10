@@ -28,7 +28,7 @@ De nuestra consideración:
 
 Se adjunta el **Certificado de Calidad** del lote, emitido por el fabricante (Anexo 1).
 
-**La presente carta es válida únicamente para la Orden de Compra, el proveedor, la factura y el lote indicados.** SERVICIOS BARTEK E.I.R.L. no garantiza la originalidad ni la trazabilidad de productos DELISOYA que no hayan sido adquiridos a nuestra empresa.
+**La presente carta es válida únicamente para la Orden de Compra, el proveedor, la factura y el lote indicados.** SERVICIOS BARTEK E.I.R.L. no garantiza la originalidad ni la trazabilidad de productos DELISOYA que no hayan sido adquiridos a nuestra empresa. La entidad puede verificar la autenticidad de esta carta escribiendo a serviciosbartek@gmail.com; atenderemos la consulta dentro de los 3 días hábiles.
 
 Atentamente,
 
