@@ -12,7 +12,7 @@ Presente.–
 
 De nuestra consideración:
 
-**SERVICIOS BARTEK E.I.R.L.**, con RUC N.° **20610900551**, representada por su Gerente, **FAVIOLA MATILDE ORIHUELA PIMENTEL**, identificada con DNI N.° **10790531**, en su calidad de **representante de marca acreditado de DELISOYA** ante PERÚ COMPRAS (Acuerdo Marco EXT-CE-2024-18, categoría Aceite vegetal), **autorizado por el titular de la marca, COMERCIAL INVICTUS S.A.C.**, conforme al numeral 10.8 de la Directiva N.° 007-2023-PERÚ COMPRAS, **declara** la **procedencia legal y el primer uso** de los productos detallados a continuación, que son **originales, nuevos, sin uso** y de la marca **DELISOYA**, y que fueron vendidos por nuestra empresa al proveedor indicado en la referencia:
+**SERVICIOS BARTEK E.I.R.L.**, con RUC N.° **20610900551**, representada por su Gerente, **FAVIOLA MATILDE ORIHUELA PIMENTEL**, identificada con DNI N.° **10790531**, en su calidad de **representante de marca acreditado de DELISOYA** ante PERÚ COMPRAS (Acuerdo Marco EXT-CE-2024-18, categoría Aceite vegetal), **autorizado por el titular de la marca, COMERCIAL INVICTUS S.A.C.**, conforme a la normativa de los Catálogos Electrónicos de Acuerdos Marco, **declara** la **procedencia legal y el primer uso** de los productos detallados a continuación, que son **originales, nuevos, sin uso** y de la marca **DELISOYA**, y que fueron vendidos por nuestra empresa al proveedor indicado en la referencia:
 
 | Dato | Detalle |
 |---|---|
