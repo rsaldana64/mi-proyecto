@@ -36,6 +36,10 @@ Atentamente,
 
 **SERVICIOS BARTEK E.I.R.L.** – RUC N.° 20610900551 · Correo: serviciosbartek@gmail.com · Teléfono: 986045123
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 **ANEXO 1 – Certificado de Calidad del lote [__________]**
 
 [Insertar aquí el certificado de calidad del lote]
