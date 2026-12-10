@@ -8,7 +8,7 @@ Presente.–
 
 **ASUNTO:** Carta de originalidad – Aceite vegetal de soya marca DELISOYA – Lote [__________].
 
-**REFERENCIA:** Orden de Compra N.° [__________] · Proveedor: [RAZÓN SOCIAL], RUC N.° [__________] · Factura de SERVICIOS BARTEK E.I.R.L. N.° [__________].
+**REFERENCIA:** Orden de Compra N.° [__________] · Proveedor: [RAZÓN SOCIAL], RUC N.° [__________].
 
 De nuestra consideración:
 
@@ -16,12 +16,16 @@ De nuestra consideración:
 
 | Dato | Detalle |
 |---|---|
+| Orden de Compra | [__________] |
+| Proveedor | [RAZÓN SOCIAL] – RUC N.° [__________] |
+| Factura de Bartek | [F001-________] de fecha [dd/mm/aaaa] |
+| Guía de Remisión de Bartek | [T001-________] de fecha [dd/mm/aaaa] |
 | Producto | Aceite vegetal de soya refinado – [presentación] |
 | Ficha-Producto | [DELI2022120_] |
-| Cantidad | [____] [cajas / unidades] |
+| Cantidad | [____] cajas de [__] unidades ([____] unidades) |
 | Lote | [__________] |
-| Fecha de producción | [__/__/____] |
-| Fecha de vencimiento | [__/__/____] |
+| Fecha de producción | [dd/mm/aaaa] |
+| Fecha de vencimiento | [dd/mm/aaaa] |
 | Registro sanitario | C1001422N/NACMIV (vigente hasta el 15/08/2027) |
 | Plan HACCP | Expediente N.° 75539-2025-CH (vigente hasta el 23/09/2027) |
 | Fabricante | COMERCIAL INVICTUS S.A.C. – RUC N.° 20543836908 |
