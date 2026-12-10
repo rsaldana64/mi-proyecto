@@ -1,8 +1,3 @@
-**MODELOS DE DECLARACIÓN JURADA PARA PROVEEDORES – ACEITE VEGETAL DELISOYA**
-*Proporcionados por SERVICIOS BARTEK E.I.R.L., representante de marca acreditado de DELISOYA. Completar los campos entre corchetes y firmar por el representante legal del proveedor. Presentar una por cada entrega.*
-
-&nbsp;
-
 **DECLARACIÓN JURADA DE CUMPLIMIENTO DEL ALMACENAMIENTO**
 
 Señores
