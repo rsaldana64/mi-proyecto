@@ -1,0 +1,41 @@
+Lima, [día] de [mes] de [año]
+
+**CARTA N.° [ddmmaaaa-n]-SERVICIOS BARTEK E.I.R.L.**
+
+Señores
+**[ENTIDAD CONTRATANTE]**
+Presente.–
+
+**ASUNTO:** Carta de originalidad – Aceite vegetal de soya marca DELISOYA – Lote [__________].
+
+**REFERENCIA:** Orden de Compra N.° [__________] · Proveedor: [RAZÓN SOCIAL], RUC N.° [__________] · Factura de SERVICIOS BARTEK E.I.R.L. N.° [__________].
+
+De nuestra consideración:
+
+**SERVICIOS BARTEK E.I.R.L.**, con RUC N.° **20610900551**, representada por su Gerente, **FAVIOLA MATILDE ORIHUELA PIMENTEL**, identificada con DNI N.° **10790531**, en su calidad de **representante de marca acreditado de DELISOYA** ante PERÚ COMPRAS (Acuerdo Marco EXT-CE-2024-18, categoría Aceite vegetal), **autorizado por el titular de la marca, COMERCIAL INVICTUS S.A.C.**, **declara** que los productos detallados a continuación son **originales, nuevos, sin uso** y de la marca **DELISOYA**, y que fueron vendidos por nuestra empresa al proveedor indicado en la referencia:
+
+| Dato | Detalle |
+|---|---|
+| Producto | Aceite vegetal de soya refinado – [presentación] |
+| Ficha-Producto | [DELI2022120_] |
+| Cantidad | [____] [cajas / unidades] |
+| Lote | [__________] |
+| Fecha de producción | [__/__/____] |
+| Fecha de vencimiento | [__/__/____] |
+| Registro sanitario | C1001422N/NACMIV (vigente hasta el 15/08/2027) |
+| Plan HACCP | Expediente N.° 75539-2025-CH (vigente hasta el 23/09/2027) |
+| Fabricante | COMERCIAL INVICTUS S.A.C. – RUC N.° 20543836908 |
+
+Se adjunta el **Certificado de Calidad** del lote, emitido por el fabricante (Anexo 1).
+
+**La presente carta es válida únicamente para la Orden de Compra, el proveedor, la factura y el lote indicados.** SERVICIOS BARTEK E.I.R.L. no garantiza la originalidad ni la trazabilidad de productos DELISOYA que no hayan sido adquiridos a nuestra empresa.
+
+Atentamente,
+
+![](../carta-reclamo/anexos/firma_faviola.png){width=4.2cm}
+
+**SERVICIOS BARTEK E.I.R.L.** – RUC N.° 20610900551 · Correo: serviciosbartek@gmail.com · Teléfono: 986045123
+
+**ANEXO 1 – Certificado de Calidad del lote [__________]**
+
+[Insertar aquí el certificado de calidad del lote]
