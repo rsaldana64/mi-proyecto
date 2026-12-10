@@ -21,7 +21,10 @@
 
 **3. ¿Es necesaria la carta de originalidad?**
 
-- **Está contemplada por PERÚ COMPRAS:** la normativa de PERÚ COMPRAS (Directiva N.° 007-2023, numeral 10.8, y comunicados por catálogo) la define como el documento **emitido por la marca o el representante de marca** que acredita la **procedencia legal y el primer uso** de los bienes. La entidad **puede pedirla en la orden de compra**, y entonces el proveedor **debe presentarla con la entrega**; si no, la entidad puede rechazar los bienes. La entidad también puede **verificar su autenticidad** con el representante de marca, que debe responder en un plazo máximo de **3 días hábiles**. No presentarla cuando es exigible puede ser causal de **exclusión del proveedor** del catálogo. También se admite **documentación análoga** con el mismo nivel de certeza.
+- **Está contemplada en las Reglas del catálogo** (Reglas Estándar Tipo I – Modificación IV, aplicables al Acuerdo Marco EXT-CE-2024-18):
+  - **Numeral 3.2:** la entidad **puede pedir en la orden de compra** una **Carta de Originalidad o documentación análoga**, que el proveedor debe presentar **obligatoriamente al internar los bienes**. Si no la presenta, es **causal de resolución de la orden de compra**. PERÚ COMPRAS puede volverla obligatoria por comunicado en ciertos catálogos o categorías.
+  - **Numeral 4.8:** la entidad puede **negarse a recibir** los bienes que no vengan con los documentos de originalidad, cuando correspondan. Si detecta mercancía **falsificada o adulterada**, no la devuelve y la denuncia ante el **Ministerio Público**.
+  - Las Reglas **no dicen quién la emite**; en la práctica la emite la **marca o el representante de marca**. La entidad puede verificarla con el representante de marca.
 - **En esta compra no la pidieron**: no figura entre las condiciones adicionales.
 - **Sí es recomendable entregarla siempre**, por tratarse de un **alimento de consumo humano**:
   - El aceite puede ser **reenvasado, adulterado, mal almacenado o vendido vencido**, igual que ocurre con las tintas de impresora rellenadas. En un alimento, el riesgo es para la **salud** de los usuarios de la entidad.
