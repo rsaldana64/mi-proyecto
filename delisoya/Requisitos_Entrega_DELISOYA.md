@@ -21,7 +21,8 @@
 
 **3. ¿Es necesaria la carta de originalidad?**
 
-- **No es un requisito** en las condiciones adicionales de esta compra, ni en la Directiva 004-2023.
+- **Está contemplada por PERÚ COMPRAS:** la Directiva N.° 007-2023-PERÚ COMPRAS (numeral 10.8) la define como el documento **emitido por la marca o el representante de marca** que acredita la **procedencia legal y el primer uso** de los bienes. La entidad **puede pedirla en la orden de compra**, y entonces el proveedor **debe presentarla con la entrega**; si no, la entidad puede rechazar los bienes. La entidad también puede **verificar su autenticidad** con el representante de marca.
+- **En esta compra no la pidieron**: no figura entre las condiciones adicionales.
 - **Sí es recomendable entregarla siempre**, por tratarse de un **alimento de consumo humano**:
   - El aceite puede ser **reenvasado, adulterado, mal almacenado o vendido vencido**, igual que ocurre con las tintas de impresora rellenadas. En un alimento, el riesgo es para la **salud** de los usuarios de la entidad.
   - El registro sanitario y el HACCP acreditan **cómo se fabrica** el producto, pero **no el recorrido** de la botella que llega a la entidad. Eso solo lo puede declarar quien la vendió.
