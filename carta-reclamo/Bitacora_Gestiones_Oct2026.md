@@ -1,7 +1,7 @@
 **BITÁCORA DE GESTIONES**
 **Cartas y reclamos ante entidades públicas – octubre de 2026**
 
-Actualizada al 5 de diciembre de 2026
+Actualizada al 10 de diciembre de 2026
 
 ---
 
@@ -194,6 +194,12 @@ Firma: Richard Saldaña Ávalos (Licitaciones) · Correo: licitaciones@forestale
 **01/12/2026: MOBIS CONFIRMADO.** Un proveedor confirma que las fichas MOBIS ya se ven para ofertar en el periodo del 01 al 09/12. **Caso MOBIS cerrado.**
 
 **01/12/2026 (10:45): correo a acreditacionrm@perucompras.gob.pe (SQP-MIKROVAL).** Asunto: *"Habilitación de subsanación de Fichas-Producto SQP-MIKROVAL"*. Se agradece la corrección del listado y se informa que en el periodo del 21 al 30/11 la plataforma no permitió subsanar las fichas 2007274, 2298513 y 2298514 porque el registro no estaba actualizado. Se pide: (1) habilitar la subsanación de forma excepcional, a la brevedad o en el periodo del 21 al 31/12/2026; (2) confirmar si la suspensión del 20/11 (hasta el 31/01/2027) alcanza a la subsanación de fichas ya existentes. Se adjunta captura de la plataforma: las 3 fichas OBSERVADO, con el aviso *"Estado Convenio: OPERACIONES, las fichas ingresadas estarán habilitadas en la siguiente convocatoria del Convenio"*. **Próximo paso:** si no responden, intentar subsanar del 21 al 31/12.
+
+**10/12/2026 – Listado oficial de representantes de marca (4,802 registros, 218 representantes, 14 Acuerdos Marco):**
+- **Bartek** figura con sus **8 categorías**: DELISOYA, MOBIS (5 categorías), SQP-MIKROVAL y SRB.
+- **Cassarino** figura con UNIVERSAL COLORS en sus 3 categorías, **incluida Pintura Arquitectónica**. La suspensión voluntaria del 04/12 alcanza a las fichas, no a la acreditación.
+- **Aceite vegetal (7 marcas):** SABORES DEL CAMPO, DOÑA VILLA, NUTREVIDA, CERRO GRANDE, DELISOYA, SUPREMIO MIKUY y 369 CALIDAD X 3. **No figuran DEL CIELO ni PALMA REAL.**
+- CAMPECHANO todavía no figura, porque la reconsideración sigue pendiente.
 
 ## 4-B. CASSARINO GROUP S.A.C.S. – Acuerdo de Adhesión
 
