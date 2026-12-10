@@ -1,1 +1,27 @@
-# mi-proyecto
+# Proyecto de gestiones – Richard Saldaña Ávalos
+
+Índice del repositorio. El estado de cada caso está en la **bitácora**: `carta-reclamo/Bitacora_Gestiones_Oct2026.md` (y su PDF).
+
+## Carpetas
+
+| Carpeta | Contenido |
+|---|---|
+| `carta-reclamo/` | Cartas, reclamos y quejas ante PERÚ COMPRAS y otras entidades. Bitácora y matriz de cumplimiento de Bartek. |
+| `carta-reclamo/escalamiento/` | Bartek: queja, OCI/Contraloría, Acuerdo de Adhesión y documentos de PERÚ COMPRAS. |
+| `carta-reclamo/cassarino/` | Cassarino Group: Acuerdo de Adhesión y cartas sobre plomo en pinturas (Exp. 2026-0010917). |
+| `carta-reclamo/huacho/` | ABS: deuda de la Municipalidad de Huaura – Huacho (carta notarial). |
+| `carta-reclamo/daxsa/` · `forestales/` | DAXSA y Forestales Daxsa (AGRO RURAL). |
+| `carta-reclamo/anexos*/` | Capturas, oficios y anexos de cada caso. |
+| `delisoya/` | DELISOYA: calculadora de precios, plantilla de carta de originalidad, carta a logística, requisitos de entrega, modelos de DJ, registro de cartas y conciliación Estado vs. Bartek. |
+
+## Casos abiertos (resumen al 10/12/2026)
+
+- **Cassarino – plomo:** carta presentada el 04/12 (Exp. 2026-0010917). Pintura vial vence el 04/06/2027.
+- **ABS – CAMPECHANO:** reconsideración Exp. 2026-0010368; resolución hacia el 05/01/2027 (recordatorio programado el 06/01).
+- **Bartek – SQP-MIKROVAL:** subsanar 3 fichas observadas (21–31/12) si PERÚ COMPRAS lo permite.
+- **ABS – Huacho:** llevar la carta notarial a la notaría.
+- **Forestales – AGRO RURAL:** enviar carta de reiteración.
+
+## Cómo continuar en una sesión nueva
+
+Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"Lee el README, CLAUDE.md y la bitácora, y continuemos"*.
