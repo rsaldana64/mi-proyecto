@@ -90,3 +90,15 @@ Si en una revisión aparece un aviso de un dominio del Estado (.gob.pe) que no e
 **Ojo – cobertura:** según CLAUDE.md, las notificaciones de Bartek (serviciosbartek@gmail.com), ABS (abs.comercial2@gmail.com) y DAXSA/Forestales (licitaciones@forestalesdaxsa.com.pe) llegan a esos correos, no a este Gmail. Por eso aquí no aparecen casos abiertos como Cassarino Exp. 2026-0010917, ABS Exp. 2026-0010368 ni las fichas observadas de Bartek SQP-MIKROVAL. Esta bitácora solo cubre lo que llega a esta cuenta.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-11 (3.ª, primera con los reenvíos configurados)
+
+**Búsquedas (desde 11/12/2026):**
+- Fija: `(from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe) after:2026/12/11` → 0 resultados.
+- Extra por texto, sobre correos de las 4 cuentas → 0 resultados.
+- Control: no llegó ningún correo de las 4 cuentas ni dirigido a ellas desde el 10/12. Es normal si el filtro se configuró hoy y aún no entra nada nuevo. Con esto no se puede confirmar que el reenvío funcione.
+
+**Avisos nuevos: ninguno. Sin alertas en rojo.**
+**Pendiente de antes:** DAXSA/Forestales, expedientes 2026-0008966 y 2026-0009505 (Mesa de Partes PERÚ COMPRAS), siguen sin respuesta en el correo.
