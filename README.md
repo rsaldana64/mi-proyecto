@@ -38,3 +38,7 @@ Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"L
 | Gmail y Drive **a pedido** (buscar un correo, leer un adjunto) | Avisos automáticos de correos importantes a Telegram (radar Lima Compra, 10, 14 y 18 h) |
 
 Puente: la PC guarda en `G:\Mi unidad\CLAUDE` (y la tarea diaria de 21:15 copia bitácoras y maestros); la nube lo lee con el conector de Drive.
+
+## Avisos por correo (desde 11/12/2026)
+
+serviciosbartek@gmail.com, abs.comercial2@gmail.com y licitaciones@forestalesdaxsa.com.pe tienen un filtro que reenvía a rsaldana64@gmail.com los correos de `perucompras.gob.pe`, `seace.gob.pe`, `oece.gob.pe` y `munlima.gob.pe` (solo correos nuevos; nunca a Spam). El chat **Avisos** (nube) los revisa con "revisa avisos" y lleva `avisos/BITACORA_AVISOS.md` en su rama. Cassarino no tiene correo propio configurado.
