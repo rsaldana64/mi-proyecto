@@ -25,4 +25,4 @@
 
 ## Cómo continuar en una sesión nueva
 
-Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"Lee el README, CLAUDE.md y la bitácora, y continuemos"*. Para SEACE: *"Lee `seace/BITACORA_SEACE.md` completa (reglas 0–35) y continuemos con [producto]"*; correr programas requiere una sesión con acceso a la PC.
+Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"Lee el README, CLAUDE.md y la bitácora, y continuemos"*. Para SEACE: *"Lee `seace/BITACORA_SEACE.md` completa (reglas 0–35) y continuemos con [producto]"*; correr programas requiere una sesión con acceso a la PC. **Puente PC → nube:** la PC corre `C:\Users\rsald\COPIAR_A_DRIVE.bat` y deja bitácoras, maestros e informes (~57 MB) en Google Drive `Mi unidad/CLAUDE/`; la sesión en la nube los lee con el conector de Drive (primera copia: 10/12/2026).
