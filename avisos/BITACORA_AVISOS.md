@@ -102,3 +102,20 @@ Si en una revisión aparece un aviso de un dominio del Estado (.gob.pe) que no e
 
 **Avisos nuevos: ninguno. Sin alertas en rojo.**
 **Pendiente de antes:** DAXSA/Forestales, expedientes 2026-0008966 y 2026-0009505 (Mesa de Partes PERÚ COMPRAS), siguen sin respuesta en el correo.
+
+---
+
+## Revisión 2026-12-11 (4.ª): documentos subidos por el usuario
+
+Origen: dos PDF subidos al chat. Se enviaron a rsa64@hotmail.com y no están en este Gmail: buscando "008804", "0854-2026", "IM-CE-2020-10" y el RUC no aparecen. Esta revisión no sirve para confirmar el punto de los reenvíos.
+
+| Fecha doc. | Empresa | Entidad | De qué trata | ¿Exige respuesta? | Plazo / fecha límite |
+|---|---|---|---|---|---|
+| 04/12/2026 | **Protección Regional Instrumentos y Soluciones Médicas a la Salud S.A.C.** (RUC 20606310367), empresa no incluida en la Configuración | PERÚ COMPRAS – DCEME. Oficio N.° 008804-2026-PERÚ COMPRAS-DCEME y Formato F-003-DEVGAR N.° 0854-2026 (18/11/2026) | Devolución **de oficio** de la garantía de fiel cumplimiento del Acuerdo Marco IM-CE-2020-10 (Llantas, neumáticos y accesorios), que ya terminó. PERÚ COMPRAS la autoriza y la abona a la cuenta registrada en la plataforma (CCI terminado en …0647). | **No.** Es solo informativo. | PERÚ COMPRAS (Oficina de Administración) debe pagar en un máximo de **15 días hábiles** desde que recibe el formato (num. 8.2.10, Directiva 007-2019 v2). Si lo recibió alrededor del 04/12, la fecha estimada es el **30/12/2026**. No es un plazo nuestro. |
+
+**Qué hacer:**
+- Verificar que la cuenta CCI …0647 siga activa.
+- Si al 30/12/2026, más o menos, no llegó el abono, consultar a informes@perucompras.gob.pe y no a Mesa de Partes. Si no responden, puede hacer falta una carta (chat "Perú Compras y cartas").
+- Hay que decidir si esta empresa se agrega a la Configuración: su correo de notificaciones es rsa64@hotmail.com, que hoy no reenvía.
+
+Cálculo de los 15 días hábiles: desde el lunes 07/12, sin contar sábados, domingos, el 08/12 ni el 09/12 (Inmaculada Concepción y Batalla de Ayacucho) ni el 25/12.
