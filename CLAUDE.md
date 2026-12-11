@@ -12,7 +12,7 @@ Responde siempre en español, de forma clara y directa. No hagas demasiadas preg
 | **ABS Bienes & Servicios E.I.R.L.** | 20608727583 | Abby Gabriela Bueno Saldaña (Titular Gerente). Firma: `carta-reclamo/firma_abs.png` | Correo abs.comercial2@gmail.com · Marca en trámite: CAMPECHANO |
 | **Importadora DAXSA S.A.C.** | 20611290757 | Diana Aydee Araujo Izique (Gerente General) | Correo **solo** licitaciones@forestalesdaxsa.com.pe |
 | **Forestales Daxsa S.A.C.** | — | Richard Saldaña Ávalos (Licitaciones) | Correo **solo** licitaciones@forestalesdaxsa.com.pe |
-| **Cassarino Group S.A.C.S.** | 20613312448 | Jesús Noé Sánchez Silva (Representante legal) (sin imagen de firma) | Usuario cassarino.01 · Marca UNIVERSAL COLORS (pinturas) |
+| **Cassarino Group S.A.C.S.** | 20613312448 | Jesús Noé Sánchez Silva (Representante legal) (sin imagen de firma) | Correo cassarinogroup@gmail.com · Usuario cassarino.01 · Marca UNIVERSAL COLORS (pinturas) |
 
 DELISOYA: el titular de la marca es **Comercial Invictus S.A.C.** (RUC 20543836908); Bartek es representante de marca autorizado por Anexo 4 (no exclusivo).
 

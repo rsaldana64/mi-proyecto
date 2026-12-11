@@ -41,4 +41,4 @@ Puente: la PC guarda en `G:\Mi unidad\CLAUDE` (y la tarea diaria de 21:15 copia 
 
 ## Avisos por correo (desde 11/12/2026)
 
-serviciosbartek@gmail.com, abs.comercial2@gmail.com y licitaciones@forestalesdaxsa.com.pe tienen un filtro que reenvía a rsaldana64@gmail.com los correos de `perucompras.gob.pe`, `seace.gob.pe`, `oece.gob.pe` y `munlima.gob.pe` (solo correos nuevos; nunca a Spam). El chat **Avisos** (nube) los revisa con "revisa avisos" y lleva `avisos/BITACORA_AVISOS.md` en su rama. Cassarino no tiene correo propio configurado.
+serviciosbartek@gmail.com, abs.comercial2@gmail.com, licitaciones@forestalesdaxsa.com.pe y cassarinogroup@gmail.com tienen un filtro que reenvía a rsaldana64@gmail.com los correos de `perucompras.gob.pe`, `seace.gob.pe`, `oece.gob.pe` y `munlima.gob.pe` (solo correos nuevos; nunca a Spam). El chat **Avisos** (nube) los revisa con "revisa avisos" y lleva `avisos/BITACORA_AVISOS.md` en su rama.
