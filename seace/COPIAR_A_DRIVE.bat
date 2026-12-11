@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-setlocal
+setlocal EnableDelayedExpansion
 set "MODO=%~1"
 REM ==========================================================
 REM  COPIAR_A_DRIVE.bat  (creado 10/12/2026)
@@ -22,11 +22,14 @@ if not defined DRIVE if exist "G:\My Drive\" set "DRIVE=G:\My Drive"
 if not defined DRIVE (
   echo No encuentro Google Drive en G:\Mi unidad ni G:\My Drive.
   echo Abre Google Drive para escritorio y vuelve a intentar.
+  if exist "C:\Users\rsald\COMUN\telegram_aviso.ps1" powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\rsald\COMUN\telegram_aviso.ps1" -Mensaje "COPIA A DRIVE: FALLO. No encuentro Google Drive (G:). Abre Google Drive en la PC."
   if /I not "%MODO%"=="AUTO" pause
   exit /b 1
 )
 set "DESTINO=%DRIVE%\CLAUDE"
 set "LOG=%ORIGEN%\COPIAR_A_DRIVE_log.txt"
+set "TG=%ORIGEN%\COMUN\telegram_aviso.ps1"
+set "FALLAS="
 
 set "TIPOS=*.md *.xlsx LEEME*.txt CAMBIOS*.txt RELEVO*.txt BITACORA*.txt"
 set "EXCLUIR=/XD descargas _archivo versiones respaldo* RESPALDO* logs ocr* texto* biblioteca __pycache__ .git node_modules venv .venv"
@@ -57,10 +60,13 @@ for %%C in (%CARPETAS%) do (
   if exist "%ORIGEN%\%%C\" (
     echo Copiando %%C ...
     robocopy "%ORIGEN%\%%C" "%DESTINO%\%%C" %TIPOS% %OPC% %EXCLUIR% /NDL /LOG+:"%LOG%"
+    if errorlevel 8 set "FALLAS=!FALLAS! %%C"
   )
 )
 if exist "%ORIGEN%\RELEVO_local.txt" copy /Y "%ORIGEN%\RELEVO_local.txt" "%DESTINO%\" >nul
 echo %date% %time% > "%DESTINO%\ULTIMA_COPIA.txt"
+if defined FALLAS (set "MSJ=COPIA A DRIVE: con ERRORES en!FALLAS!. Revisa C:\Users\rsald\COPIAR_A_DRIVE_log.txt") else (set "MSJ=COPIA A DRIVE OK %date% %time:~0,5%. Bitacoras y maestros en Drive CLAUDE.")
+if exist "%TG%" powershell -NoProfile -ExecutionPolicy Bypass -File "%TG%" -Mensaje "!MSJ!"
 
 echo.
 echo LISTO. Copiado a %DESTINO%
