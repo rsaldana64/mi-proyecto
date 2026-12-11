@@ -35,6 +35,6 @@ Abrir una sesión de Claude Code en la nube con este repositorio y escribir: *"L
 | Cartas, reclamos, documentos Word/PDF | Páginas con clave del usuario: SUNAT, Perú Compras, SEACE, bancos (la clave la escribe el usuario) |
 | Analizar Excel/PDF subidos o en Google Drive | Correr programas y `.bat` (SEACE, radares, maestros) |
 | Cálculos y reportes (retenciones, precios, conciliación DELISOYA) | Archivos que solo están en la PC |
-| Gmail y Drive | Todo lo que necesite el navegador de la PC |
+| Gmail y Drive **a pedido** (buscar un correo, leer un adjunto) | Avisos automáticos de correos importantes a Telegram (radar Lima Compra, 10, 14 y 18 h) |
 
 Puente: la PC guarda en `G:\Mi unidad\CLAUDE` (y la tarea diaria de 21:15 copia bitácoras y maestros); la nube lo lee con el conector de Drive.
