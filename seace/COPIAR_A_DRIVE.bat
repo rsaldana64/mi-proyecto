@@ -1,6 +1,7 @@
 @echo off
 chcp 65001 >nul
 setlocal
+set "MODO=%~1"
 REM ==========================================================
 REM  COPIAR_A_DRIVE.bat  (creado 10/12/2026)
 REM  Copia SOLO lo liviano (bitacoras .md, maestros/informes .xlsx,
@@ -11,6 +12,7 @@ REM  - NO copia descargas, PDF, OCR, _archivo, versiones ni respaldos.
 REM  - Archivos de mas de 25 MB se saltan.
 REM  - Primero muestra lo que copiaria (prueba) y pide confirmar.
 REM  Va en C:\Users\rsald\
+REM  Con el parametro AUTO copia sin preguntar (lo usa la tarea programada).
 REM ==========================================================
 
 set "ORIGEN=C:\Users\rsald"
@@ -20,7 +22,7 @@ if not defined DRIVE if exist "G:\My Drive\" set "DRIVE=G:\My Drive"
 if not defined DRIVE (
   echo No encuentro Google Drive en G:\Mi unidad ni G:\My Drive.
   echo Abre Google Drive para escritorio y vuelve a intentar.
-  pause
+  if /I not "%MODO%"=="AUTO" pause
   exit /b 1
 )
 set "DESTINO=%DRIVE%\CLAUDE"
@@ -31,6 +33,7 @@ set "EXCLUIR=/XD descargas _archivo versiones respaldo* RESPALDO* logs ocr* text
 set "OPC=/S /XO /MAX:26214400 /R:1 /W:2 /NP /NJH"
 set "CARPETAS=Seace PERU_COMPRAS PLADICOP LIMA_COMPRA PODER_JUDICIAL COMUN"
 
+if /I "%MODO%"=="AUTO" goto COPIAR
 echo.
 echo === PRUEBA: esto es lo que se copiaria a %DESTINO% ===
 for %%C in (%CARPETAS%) do (
@@ -48,7 +51,8 @@ if /I not "%OK%"=="S" (
   exit /b 0
 )
 
-echo ==== %date% %time% ==== >> "%LOG%"
+:COPIAR
+echo ==== %date% %time% %MODO% ==== >> "%LOG%"
 for %%C in (%CARPETAS%) do (
   if exist "%ORIGEN%\%%C\" (
     echo Copiando %%C ...
@@ -61,4 +65,4 @@ echo %date% %time% > "%DESTINO%\ULTIMA_COPIA.txt"
 echo.
 echo LISTO. Copiado a %DESTINO%
 echo Registro: %LOG%
-pause
+if /I not "%MODO%"=="AUTO" pause
