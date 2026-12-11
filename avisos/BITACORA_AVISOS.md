@@ -5,6 +5,50 @@ Fuentes: PERÚ COMPRAS, SEACE/OECE, LIMA COMPRA (etiqueta AVISOS o dominios ofic
 Se excluye todo lo de ventas: órdenes de compra, cotizaciones, pagos, entregas, buena pro.
 🔴 = vence en 3 días hábiles o menos.
 
+
+## Configuración
+
+_Última actualización: 11/12/2026_
+
+### 1. Cuentas que reenvían a rsaldana64@gmail.com
+Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde el 11/12/2026 y que nunca los manda a Spam.
+
+| Empresa | RUC | Correo que reenvía | Desde |
+|---|---|---|---|
+| Servicios Bartek E.I.R.L. | 20610900551 | serviciosbartek@gmail.com | 11/12/2026 |
+| ABS Bienes & Servicios E.I.R.L. | 20608727583 | abs.comercial2@gmail.com | 11/12/2026 |
+| Importadora DAXSA S.A.C. | 20611290757 | licitaciones@forestalesdaxsa.com.pe | 11/12/2026 |
+| Forestales Daxsa S.A.C. | — | licitaciones@forestalesdaxsa.com.pe (el mismo correo) | 11/12/2026 |
+| Cassarino Group S.A.C.S. | 20613312448 | cassarinogroup@gmail.com | 11/12/2026 |
+
+### 2. Búsqueda fija (es la misma lista de dominios que usa el filtro)
+`from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe`
+
+Para los reenvíos, el remitente original suele ir dentro del texto del correo. Por eso en cada revisión también se buscan esos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
+
+| Fecha | Cambio en la búsqueda |
+|---|---|
+| 11/12/2026 | Lista inicial: perucompras.gob.pe, seace.gob.pe, oece.gob.pe, munlima.gob.pe |
+
+### 3. Cómo identificar la empresa
+Se mira en este orden: (a) el campo "Para"; (b) la cuenta original a la que llegó el correo antes del reenvío; (c) el RUC o la razón social dentro del texto. Si no se puede saber: **"empresa por confirmar"**.
+Si llega por licitaciones@forestalesdaxsa.com.pe y no trae RUC ni razón social, puede ser DAXSA o Forestales Daxsa: se anota como "empresa por confirmar (DAXSA o Forestales)".
+
+### 4. Entidad nueva
+Cuando el usuario diga "agrega X a la búsqueda": se añade `OR from:X` a la búsqueda fija y a la tabla del punto 2, con la fecha. Además se le recuerda agregarlo en el filtro de las 4 cuentas: Gmail → ⚙ → Filtros → editar → en "De" agregar `OR X`.
+
+### 5. Empresa nueva
+Se anota su nombre, RUC y correo en la tabla del punto 1, y se le recuerda al usuario configurar en ese correo el reenvío a rsaldana64@gmail.com con el mismo filtro.
+
+### 6. Dominio del Estado fuera de la lista
+Si en una revisión aparece un aviso de un dominio del Estado (.gob.pe) que no está en la lista y trata de representación de marca o acuerdos marco, se le avisa al usuario para que decida si se agrega.
+
+### Reglas que no cambian
+- Solo avisos, no ventas: nada de órdenes de compra, cotizaciones, pagos, entregas ni buena pro.
+- Plazos en días hábiles, con fecha límite. 🔴 si vence en 3 días hábiles o menos.
+- No se responden ni se envían correos.
+- Si un aviso necesita carta, se le dice al usuario; las cartas se hacen en el chat "Perú Compras y cartas".
+
 ---
 
 ## Revisión 2026-12-11 (primera revisión)
