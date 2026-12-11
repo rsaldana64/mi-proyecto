@@ -119,3 +119,5 @@ Origen: dos PDF subidos al chat. Se enviaron a rsa64@hotmail.com y no están en 
 - Hay que decidir si esta empresa se agrega a la Configuración: su correo de notificaciones es rsa64@hotmail.com, que hoy no reenvía.
 
 Cálculo de los 15 días hábiles: desde el lunes 07/12, sin contar sábados, domingos, el 08/12 ni el 09/12 (Inmaculada Concepción y Batalla de Ayacucho) ni el 25/12.
+
+**Actualización 11/12/2026:** se revisó la cuenta con el cuadro de cuentas bancarias del usuario. El CCI del Formato 0854-2026 (…0647) **coincide** con la cuenta en soles de Scotiabank de Protección Regional. La devolución irá a una cuenta correcta. (No se guardan números de cuenta en el repositorio.)
