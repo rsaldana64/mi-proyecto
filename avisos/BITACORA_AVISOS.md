@@ -24,7 +24,10 @@ Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde 
 ### 2. Búsqueda fija (es la misma lista de dominios que usa el filtro)
 `from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe`
 
-Para los reenvíos, el remitente original suele ir dentro del texto del correo. Por eso en cada revisión también se buscan esos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
+El reenvío automático por filtro de Gmail normalmente conserva el remitente original, así que la búsqueda fija debería encontrar los avisos reenviados. Igual se mantiene una **búsqueda extra por texto**: esos mismos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
+
+**Por confirmar:** en la primera revisión que tenga un aviso reenviado, anotar aquí cuál de las dos búsquedas lo encontró (la fija, la extra o ambas).
+- Resultado: _pendiente_
 
 | Fecha | Cambio en la búsqueda |
 |---|---|
