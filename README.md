@@ -42,3 +42,14 @@ Puente: la PC guarda en `G:\Mi unidad\CLAUDE` (y la tarea diaria de 21:15 copia 
 ## Avisos por correo (desde 11/12/2026)
 
 serviciosbartek@gmail.com, abs.comercial2@gmail.com, licitaciones@forestalesdaxsa.com.pe y cassarinogroup@gmail.com tienen un filtro que reenvía a rsaldana64@gmail.com los correos de `perucompras.gob.pe`, `seace.gob.pe`, `oece.gob.pe` y `munlima.gob.pe` (solo correos nuevos; nunca a Spam). El chat **Avisos** (nube) los revisa con "revisa avisos" y lleva `avisos/BITACORA_AVISOS.md` en su rama.
+
+## Mapa de chats (12/12/2026): un trabajo por chat
+
+| Chat | Dónde | Su único trabajo |
+|---|---|---|
+| **Cartas, gestiones y DELISOYA** (este repositorio) | Code ☁ | Cartas, reclamos, expedientes, representación de marca; DELISOYA (precios, originalidad, conciliación) |
+| **SUNAT (Empresas Varias)** | fijado | Facturas, retenciones, deudas y reportes SUNAT (bitácora base: `sunat/BITACORA_SUNAT.md`) |
+| **Avisos** | Code ☁ | Revisar correos de Perú Compras, SEACE y Lima Compra; solo avisa |
+| **Seace_Proyecto_2** | fijado (PC) | Programas SEACE y páginas con clave |
+
+Si algo no encaja claro, va a **Cartas**. Los demás chats de "Recientes" son archivo y no se usan.
