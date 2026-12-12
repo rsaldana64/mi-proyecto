@@ -41,9 +41,9 @@ _Agregada el 12/12/2026._ Es un caso personal y no de las empresas. Aquí solo s
 En cada "revisa avisos" se informa si hay respuesta nueva: inspección, observación, aprobación o requerimiento con plazo. La regla del 🔴 se aplica igual.
 
 ### 2-C. Revisión automática
-_Creada el 12/12/2026._ Es una tarea programada llamada "Revisa avisos diario" que corre **de lunes a viernes a las 7:40 a. m. (hora de Lima)**. Cada vez abre una sesión nueva, hace "revisa avisos" con esta Configuración, anota "Revisión AAAA-MM-DD (automática)" en esta bitácora y la sube a la rama.
+_Creada el 12/12/2026._ Es una tarea programada llamada "Revisa avisos diario" que corre **todos los días, de lunes a domingo, a las 7:40 a. m. (hora de Lima)**. Cada vez abre una sesión nueva, hace "revisa avisos" con esta Configuración, anota "Revisión AAAA-MM-DD (automática)" en esta bitácora y la sube a la rama.
 **Aviso:** notificación de la app de Claude en el celular. La primera línea dice 🔴 AVISOS, 📌 AVISOS o "Sin avisos nuevos".
-**Estado (12/12/2026):** el usuario ya agregó el conector de Gmail (verificado) y el repositorio rsaldana64/mi-proyecto. La primera ejecución será el lunes 14/12/2026.
+**Estado (12/12/2026):** el usuario ya agregó el conector de Gmail (verificado) y el repositorio rsaldana64/mi-proyecto. La primera ejecución será hoy, sábado 12/12/2026, a las 7:40 a. m.
 
 ### 3. Cómo identificar la empresa
 Se mira en este orden: (a) el campo "Para"; (b) la cuenta original a la que llegó el correo antes del reenvío; (c) el RUC o la razón social dentro del texto. Si no se puede saber: **"empresa por confirmar"**.
