@@ -20,7 +20,7 @@ Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde 
 | Importadora DAXSA S.A.C. | 20611290757 | licitaciones@forestalesdaxsa.com.pe | 11/12/2026 |
 | Forestales Daxsa S.A.C. | — | licitaciones@forestalesdaxsa.com.pe (el mismo correo) | 11/12/2026 |
 | Cassarino Group S.A.C.S. | 20613312448 | cassarinogroup@gmail.com | 11/12/2026 |
-| Protección Regional Instrumentos y Soluciones Médicas a la Salud S.A.C. (**PRISMA**) | 20606310367 | prismasac10@gmail.com | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
+| Protección Regional Instrumentos y Soluciones Médicas a la Salud S.A.C. (**PRISMA**) | 20606310367 | prismasac10@gmail.com | Reenvío confirmado y filtro creado el 12/12/2026. **Pendiente de configurar el reenvío** hasta que llegue el primer correo reenviado |
 | Protección Regional (PRISMA) | 20606310367 | rsa64@hotmail.com (Outlook). Es el correo que PERÚ COMPRAS tiene registrado | Regla "Avisos a Gmail" creada el 12/12/2026. **Pendiente de configurar el reenvío** hasta que llegue el primer correo reenviado |
 | Protección Regional (PRISMA)? | 20606310367? | comercial@prismasolucion.com. Falta confirmar si es de la misma empresa | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
 
