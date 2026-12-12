@@ -40,6 +40,11 @@ _Agregada el 12/12/2026._ Es un caso personal y no de las empresas. Aquí solo s
 
 En cada "revisa avisos" se informa si hay respuesta nueva: inspección, observación, aprobación o requerimiento con plazo. La regla del 🔴 se aplica igual.
 
+### 2-C. Revisión automática
+_Creada el 12/12/2026._ Es una tarea programada llamada "Revisa avisos diario" que corre **de lunes a viernes a las 7:40 a. m. (hora de Lima)**. Cada vez abre una sesión nueva, hace "revisa avisos" con esta Configuración, anota "Revisión AAAA-MM-DD (automática)" en esta bitácora y la sube a la rama.
+**Aviso:** notificación de la app de Claude en el celular. La primera línea dice 🔴 AVISOS, 📌 AVISOS o "Sin avisos nuevos".
+**Pendiente:** agregar el conector de Gmail a la tarea (lo hace el usuario en claude.ai/code/routines). Sin él, la tarea no puede leer el correo.
+
 ### 3. Cómo identificar la empresa
 Se mira en este orden: (a) el campo "Para"; (b) la cuenta original a la que llegó el correo antes del reenvío; (c) el RUC o la razón social dentro del texto. Si no se puede saber: **"empresa por confirmar"**.
 Si llega por licitaciones@forestalesdaxsa.com.pe y no trae RUC ni razón social, puede ser DAXSA o Forestales Daxsa: se anota como "empresa por confirmar (DAXSA o Forestales)".
