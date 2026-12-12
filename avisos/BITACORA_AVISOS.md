@@ -21,7 +21,7 @@ Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde 
 | Forestales Daxsa S.A.C. | — | licitaciones@forestalesdaxsa.com.pe (el mismo correo) | 11/12/2026 |
 | Cassarino Group S.A.C.S. | 20613312448 | cassarinogroup@gmail.com | 11/12/2026 |
 | Protección Regional Instrumentos y Soluciones Médicas a la Salud S.A.C. (**PRISMA**) | 20606310367 | prismasac10@gmail.com | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
-| Protección Regional (PRISMA) | 20606310367 | rsa64@hotmail.com (Outlook). Es el correo que PERÚ COMPRAS tiene registrado | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
+| Protección Regional (PRISMA) | 20606310367 | rsa64@hotmail.com (Outlook). Es el correo que PERÚ COMPRAS tiene registrado | Regla "Avisos a Gmail" creada el 12/12/2026. **Pendiente de configurar el reenvío** hasta que llegue el primer correo reenviado |
 | Protección Regional (PRISMA)? | 20606310367? | comercial@prismasolucion.com. Falta confirmar si es de la misma empresa | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
 
 Dirección fiscal de Protección Regional, según el usuario: Calle López de Ayala 1759, Urb. San Borja Sur, San Borja, Lima. **Ojo:** el Oficio 008804-2026-PERÚ COMPRAS-DCEME la dirigió a Cal. Manuel del Pino 252, Urb. Santa Beatriz, que está desactualizada en PERÚ COMPRAS.
