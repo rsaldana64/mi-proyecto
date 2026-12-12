@@ -121,3 +121,5 @@ Origen: dos PDF subidos al chat. Se enviaron a rsa64@hotmail.com y no están en 
 Cálculo de los 15 días hábiles: desde el lunes 07/12, sin contar sábados, domingos, el 08/12 ni el 09/12 (Inmaculada Concepción y Batalla de Ayacucho) ni el 25/12.
 
 **Actualización 11/12/2026:** se revisó la cuenta con el cuadro de cuentas bancarias del usuario. El CCI del Formato 0854-2026 (…0647) **coincide** con la cuenta en soles de Scotiabank de Protección Regional. La devolución irá a una cuenta correcta. (No se guardan números de cuenta en el repositorio.)
+
+**Precisión de la fecha (12/12/2026):** los documentos no traen una fecha exacta de abono ni el monto. El formato tiene la última firma del 27/11/2026, y el oficio del 04/12/2026 dice que ya se derivó a Administración. Contando 15 días hábiles, el abono vence **entre el 22/12/2026 y el 30/12/2026**. Si el 24/12 o el 31/12 se declaran días no laborables para el sector público, podría correrse hasta los primeros días de enero de 2027. Revisar la cuenta desde el 22/12.
