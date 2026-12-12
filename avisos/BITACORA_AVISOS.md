@@ -32,7 +32,7 @@ Dirección fiscal de Protección Regional, según el usuario: Calle López de Ay
 El reenvío automático por filtro de Gmail normalmente conserva el remitente original, así que la búsqueda fija debería encontrar los avisos reenviados. Igual se mantiene una **búsqueda extra por texto**: esos mismos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
 
 **Por confirmar:** en la primera revisión que tenga un aviso reenviado, anotar aquí cuál de las dos búsquedas lo encontró (la fija, la extra o ambas).
-- Resultado: _pendiente_
+- Resultado (12/12/2026): **ambas.** Los primeros correos reenviados (OECE "Oportunidades de Negocio", 12/12/2026, dirigidos a serviciosbartek@gmail.com y licitaciones@forestalesdaxsa.com.pe) salieron en la búsqueda fija (conservan el remitente oportunidades@oece.gob.pe) y en la extra (por "Para"). El reenvío de Bartek y de DAXSA/Forestales queda comprobado. Aún sin prueba: ABS, Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com.
 
 | Fecha | Cambio en la búsqueda |
 |---|---|
@@ -151,3 +151,32 @@ Cálculo de los 15 días hábiles: desde el lunes 07/12, sin contar sábados, do
 **Actualización 11/12/2026:** se revisó la cuenta con el cuadro de cuentas bancarias del usuario. El CCI del Formato 0854-2026 (…0647) **coincide** con la cuenta en soles de Scotiabank de Protección Regional. La devolución irá a una cuenta correcta. (No se guardan números de cuenta en el repositorio.)
 
 **Precisión de la fecha (12/12/2026):** los documentos no traen una fecha exacta de abono ni el monto. El formato tiene la última firma del 27/11/2026, y el oficio del 04/12/2026 dice que ya se derivó a Administración. Contando 15 días hábiles, el abono vence **entre el 22/12/2026 y el 30/12/2026**. Si el 24/12 o el 31/12 se declaran días no laborables para el sector público, podría correrse hasta los primeros días de enero de 2027. Revisar la cuenta desde el 22/12.
+
+---
+
+## Revisión 2026-12-12 (automática)
+
+**Búsquedas (desde 11/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo, 4 correos de oportunidades@oece.gob.pe.
+- Extra (texto, remitente o "Para" de las 7 cuentas) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → 2 correos.
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 12/12 (18 procesos para serviciosbartek@gmail.com, 3 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias, no avisos. Sirvieron para comprobar que el reenvío de esas dos cuentas funciona (ver Configuración, punto 2).
+
+**2-B – Trujillo y Defensoría (caso personal, solo acuses):**
+
+| Fecha | Entidad | De qué trata | ¿Exige respuesta? | Plazo |
+|---|---|---|---|---|
+| 11/12/2026 | Municipalidad Provincial de Trujillo – Mesa de Partes Virtual | Solicitud N.° 175668 **aceptada**; se generó el Expediente N.° 60699-2026-MPT-1 (seguimiento en el portal de consulta de expedientes de la MPT) | No | — |
+| 12/12/2026 | Defensoría del Pueblo – sede La Libertad | Acuse del trámite virtual N.° 0092026000676 (Carta 002-2026). Evaluarán y notificarán aprobación u observación por correo | No (por ahora) | Si llega observación, vigilar plazo de subsanación |
+
+Todavía no hay respuesta de fondo (inspección, observación, aprobación o requerimiento).
+
+**Pendientes abiertos:**
+- Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta en el correo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
