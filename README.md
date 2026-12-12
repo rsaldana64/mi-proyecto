@@ -23,6 +23,7 @@
 - **Bartek – SQP-MIKROVAL:** subsanar 3 fichas observadas (21–31/12) si PERÚ COMPRAS lo permite.
 - **ABS – Huacho:** llevar la carta notarial a la notaría.
 - **Forestales – AGRO RURAL:** enviar carta de reiteración.
+- **Familia – cables Verdi 951-957, Trujillo:** Municipalidad Exp. 60699-2026-MPT-1 (aceptado 11/12) y Defensoría Trámite 0092026000676 (12/12). Ver `familia/trujillo-cables/`.
 
 ## Cómo continuar en una sesión nueva
 
