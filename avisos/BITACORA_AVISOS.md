@@ -27,7 +27,7 @@ Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde 
 Dirección fiscal de Protección Regional, según el usuario: Calle López de Ayala 1759, Urb. San Borja Sur, San Borja, Lima. **Ojo:** el Oficio 008804-2026-PERÚ COMPRAS-DCEME la dirigió a Cal. Manuel del Pino 252, Urb. Santa Beatriz, que está desactualizada en PERÚ COMPRAS.
 
 ### 2. Búsqueda fija (es la misma lista de dominios que usa el filtro)
-`from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe`
+`from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe OR from:sunat.gob.pe`
 
 El reenvío automático por filtro de Gmail normalmente conserva el remitente original, así que la búsqueda fija debería encontrar los avisos reenviados. Igual se mantiene una **búsqueda extra por texto**: esos mismos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
 
@@ -37,6 +37,14 @@ El reenvío automático por filtro de Gmail normalmente conserva el remitente or
 | Fecha | Cambio en la búsqueda |
 |---|---|
 | 11/12/2026 | Lista inicial: perucompras.gob.pe, seace.gob.pe, oece.gob.pe, munlima.gob.pe |
+| 12/12/2026 | Se agrega **sunat.gob.pe** (incluye correo.sunat.gob.pe). Hay que agregarlo también en los filtros de las 5 cuentas de Gmail y en la regla de Outlook de rsa64@hotmail.com |
+
+### 2-A. Reglas para SUNAT (desde 12/12/2026)
+- **Sí se avisa:** notificaciones del Buzón Electrónico SOL, resoluciones de determinación o de multa, órdenes de pago, cobranza coactiva (REC), fiscalizaciones y requerimientos con plazo, y comunicados de fraccionamiento o de pérdida de beneficios.
+- **No se avisa:** facturas, boletas y otros comprobantes electrónicos (webmaster@correo.sunat.gob.pe "Factura Electronica"), códigos de Clave SOL ni publicidad.
+- El correo de SUNAT casi nunca trae el detalle; solo dice que hay una notificación en el buzón. Se anota la empresa (por el RUC o la cuenta), la fecha del depósito y "ver en Buzón SOL". El documento lo revisa el usuario o el Claude de la PC. El plazo exacto se calcula cuando se conozca el documento. Ojo: la notificación por buzón se da por recibida, en general, desde el día hábil siguiente al depósito, aunque no se abra.
+- Se marca 📌 por defecto, y 🔴 si el correo menciona cobranza coactiva o un plazo de 3 días hábiles o menos.
+- El seguimiento de fondo va en `sunat/BITACORA_SUNAT.md` (chat de SUNAT).
 
 ### 2-B. Búsqueda aparte: respuestas a reclamos de la Municipalidad Provincial de Trujillo y la Defensoría del Pueblo
 _Agregada el 12/12/2026._ Es un caso personal y no de las empresas. Aquí solo se vigila si llegan respuestas por correo. El detalle del caso se lleva en su propio chat y no se copia aquí.
