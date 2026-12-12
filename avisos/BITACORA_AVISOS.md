@@ -180,3 +180,13 @@ Todavía no hay respuesta de fondo (inspección, observación, aprobación o req
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-12 (prueba de notificación)
+
+Ejecución manual pedida por el usuario para comprobar que la notificación llega al celular. Solo se buscó lo recibido después de las 12:40 UTC del 12/12/2026, con los dominios fijos, los de 2-B y las 7 cuentas (remitente, "Para" y texto).
+
+- Resultado: 2 hilos con fecha 12/12, los dos **anteriores** a las 12:40 UTC (OECE Oportunidades a las 10:02 UTC y acuse de la Defensoría a las 10:21 UTC). Ya se anotaron en la revisión automática de hoy.
+- **Nada nuevo después de las 12:40 UTC. Sin alertas en rojo.**
+- Los pendientes abiertos no cambian (garantía IM-CE-2020-10: abono entre el 22/12 y el 30/12/2026; expedientes de DAXSA sin respuesta).
