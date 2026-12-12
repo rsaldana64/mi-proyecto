@@ -20,6 +20,8 @@ Cada cuenta tiene un filtro de Gmail que reenvía solo los correos nuevos desde 
 | Importadora DAXSA S.A.C. | 20611290757 | licitaciones@forestalesdaxsa.com.pe | 11/12/2026 |
 | Forestales Daxsa S.A.C. | — | licitaciones@forestalesdaxsa.com.pe (el mismo correo) | 11/12/2026 |
 | Cassarino Group S.A.C.S. | 20613312448 | cassarinogroup@gmail.com | 11/12/2026 |
+| Protección Regional Instrumentos y Soluciones Médicas a la Salud S.A.C. | 20606310367 | rsa64@hotmail.com (Outlook) | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
+| Prisma (razón social y RUC por confirmar) | por confirmar | comercial@prismasolucion.com | **Pendiente de configurar el reenvío** (agregada 12/12/2026) |
 
 ### 2. Búsqueda fija (es la misma lista de dominios que usa el filtro)
 `from:perucompras.gob.pe OR from:seace.gob.pe OR from:oece.gob.pe OR from:munlima.gob.pe`
