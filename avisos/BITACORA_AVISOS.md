@@ -37,9 +37,11 @@ El reenvío automático por filtro de Gmail normalmente conserva el remitente or
 | Fecha | Cambio en la búsqueda |
 |---|---|
 | 11/12/2026 | Lista inicial: perucompras.gob.pe, seace.gob.pe, oece.gob.pe, munlima.gob.pe |
-| 12/12/2026 | Se agrega **sunat.gob.pe** (incluye correo.sunat.gob.pe). Hay que agregarlo también en los filtros de las 5 cuentas de Gmail y en la regla de Outlook de rsa64@hotmail.com |
+| 12/12/2026 | Se agrega **sunat.gob.pe** (incluye correo.sunat.gob.pe), **solo para Bartek, ABS y PRISMA**. Va en los filtros de serviciosbartek, abs.comercial2 y prismasac10, y en la regla de Outlook de rsa64@hotmail.com |
 
 ### 2-A. Reglas para SUNAT (desde 12/12/2026)
+- **Solo para 3 empresas:** Servicios Bartek (RUC 20610900551), ABS Bienes & Servicios (RUC 20608727583) y Protección Regional / PRISMA (RUC 20606310367). Los correos de SUNAT de cualquier otra empresa o RUC (DAXSA, Forestales, Cassarino o personales) **se ignoran**.
+- Filtro con sunat.gob.pe **solo en:** serviciosbartek@gmail.com, abs.comercial2@gmail.com, prismasac10@gmail.com y rsa64@hotmail.com. **No** en licitaciones@forestalesdaxsa.com.pe ni en cassarinogroup@gmail.com.
 - **Sí se avisa:** notificaciones del Buzón Electrónico SOL, resoluciones de determinación o de multa, órdenes de pago, cobranza coactiva (REC), fiscalizaciones y requerimientos con plazo, y comunicados de fraccionamiento o de pérdida de beneficios.
 - **No se avisa:** facturas, boletas y otros comprobantes electrónicos (webmaster@correo.sunat.gob.pe "Factura Electronica"), códigos de Clave SOL ni publicidad.
 - El correo de SUNAT casi nunca trae el detalle; solo dice que hay una notificación en el buzón. Se anota la empresa (por el RUC o la cuenta), la fecha del depósito y "ver en Buzón SOL". El documento lo revisa el usuario o el Claude de la PC. El plazo exacto se calcula cuando se conozca el documento. Ojo: la notificación por buzón se da por recibida, en general, desde el día hábil siguiente al depósito, aunque no se abra.
