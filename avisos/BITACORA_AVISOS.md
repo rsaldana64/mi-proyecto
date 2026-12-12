@@ -33,6 +33,13 @@ El reenvío automático por filtro de Gmail normalmente conserva el remitente or
 |---|---|
 | 11/12/2026 | Lista inicial: perucompras.gob.pe, seace.gob.pe, oece.gob.pe, munlima.gob.pe |
 
+### 2-B. Búsqueda aparte: respuestas a reclamos de la Municipalidad Provincial de Trujillo y la Defensoría del Pueblo
+_Agregada el 12/12/2026._ Es un caso personal y no de las empresas. Aquí solo se vigila si llegan respuestas por correo. El detalle del caso se lleva en su propio chat y no se copia aquí.
+
+`from:munitrujillo.gob.pe OR from:defensoria.gob.pe`
+
+En cada "revisa avisos" se informa si hay respuesta nueva: inspección, observación, aprobación o requerimiento con plazo. La regla del 🔴 se aplica igual.
+
 ### 3. Cómo identificar la empresa
 Se mira en este orden: (a) el campo "Para"; (b) la cuenta original a la que llegó el correo antes del reenvío; (c) el RUC o la razón social dentro del texto. Si no se puede saber: **"empresa por confirmar"**.
 Si llega por licitaciones@forestalesdaxsa.com.pe y no trae RUC ni razón social, puede ser DAXSA o Forestales Daxsa: se anota como "empresa por confirmar (DAXSA o Forestales)".
