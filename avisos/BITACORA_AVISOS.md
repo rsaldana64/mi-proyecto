@@ -190,3 +190,26 @@ Ejecución manual pedida por el usuario para comprobar que la notificación lleg
 - Resultado: 2 hilos con fecha 12/12, los dos **anteriores** a las 12:40 UTC (OECE Oportunidades a las 10:02 UTC y acuse de la Defensoría a las 10:21 UTC). Ya se anotaron en la revisión automática de hoy.
 - **Nada nuevo después de las 12:40 UTC. Sin alertas en rojo.**
 - Los pendientes abiertos no cambian (garantía IM-CE-2020-10: abono entre el 22/12 y el 30/12/2026; expedientes de DAXSA sin respuesta).
+
+---
+
+## Revisión 2026-12-13 (automática)
+
+**Búsquedas (desde 12/12/2026, después de la prueba de las 12:40 UTC):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo nuevo del 13/12: 4 correos de oportunidades@oece.gob.pe.
+- Extra (remitente, "Para" o texto con esos dominios, en las 7 cuentas) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo (solo el acuse del 12/12, ya anotado).
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 13/12 (18 procesos para serviciosbartek@gmail.com y 3 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** siguen sin llegar correos reenviados de ABS, Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com (puede ser solo porque no hubo correos nuevos de esas entidades). Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta en el correo.
+- Trujillo (Exp. 60699-2026-MPT-1) y Defensoría (trámite 0092026000676): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
