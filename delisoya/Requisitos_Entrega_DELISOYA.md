@@ -31,3 +31,13 @@
   - El registro sanitario y el HACCP acreditan **cómo se fabrica** el producto, pero **no el recorrido** de la botella que llega a la entidad. Eso solo lo puede declarar quien la vendió.
   - La carta une **lote + factura + orden de compra**: la entidad sabe que el producto viene de la cadena autorizada de la marca.
 - **Regla de Bartek:** toda venta de DELISOYA sale con carta de originalidad y certificado de calidad del lote. **Sin factura de Bartek, no hay carta.** Si un producto se adquirió por otro canal, Bartek no garantiza su originalidad ni su trazabilidad.
+
+## Vida útil mínima al entregar (verificado el 14/12/2026)
+
+**El aceite debe llegar al almacén de la entidad con al menos el 50 % de su vida útil.** El cálculo usa la fecha de recepción, la fecha de vencimiento de la etiqueta y la vida útil total del producto. Si no cumple, la entidad puede rechazar la entrega.
+
+Fuentes del Acuerdo Marco EXT-CE-2024-18 (publicadas en gob.pe, publicación 6249108):
+- **Reglas de operatividad, Anexo N.° 01**, "Otras condiciones especiales para la contratación", numeral 2.
+- **Ficha técnica de aceite vegetal**, numerales 11.2 y 12 ("Tiempo de vida útil al momento de la entrega"). La garantía (11.1) dura todo el tiempo de vida útil declarado.
+
+Ejemplo: con una vida útil de 12 meses, el lote debe entregarse con 6 meses o más antes de su vencimiento.
