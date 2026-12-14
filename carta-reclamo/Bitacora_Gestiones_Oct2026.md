@@ -77,6 +77,8 @@ La observación es del **29/09/2026, 5:24 p. m.**: *"Ficha-producto subsanada en
 
 **09/11/2026: las fichas de PALMA REAL ya no figuran en el CEAM de PERÚ COMPRAS (retiradas).** Caso resuelto a favor de Bartek. **10/11/2026:** el reclamo del Libro de Reclamaciones **12vcr5e70** (del 07/10/2026, por falta de respuesta al Exp. 2026-0002646) fue **ACEPTADO**, con disculpas, según el **Memorando N.° 1988-2026-PERÚ COMPRAS-DCEME**. Ese memorando y el **Oficio N.° 007611-2026-DCEME (06/11)** confirman la **exclusión temporal** de las fichas de PALMA REAL por HACCP vencido (Formato de Exclusión Temporal N.° 0001-2026-ET, literal c) del numeral 8.1.2 de la Directiva 005-2025). La **suspensión de la acreditación** sigue en evaluación (Oficio 7620-2026); no se indica cuánto durará. Captura del buscador del CEAM (categoría Aceite vegetal: 10 fichas ofertadas, ninguna de PALMA REAL) guardada en `anexos_haccp/ceam_aceite_vegetal_09112026.png`.
 
+**14/12/2026: consulta en DIGESA (Validación Técnica del Plan HACCP).** El HACCP está a nombre de **AGROINDUSTRIAS INTEGRADAS S A** (RUC 20100376203), planta Av. Angélica Gamarra 870, Urb. El Trébol (Mercado de Caquetá), Los Olivos, Lima. Expedientes: 7474-2013, 6346-2014, 29524-2016, 11687-2016, 29156-2018, 57992-2021, **88358-2023** (el de la ficha, vencido el 01/12/2025) y **96174-2025-CH (nuevo, probable renovación)**. Por confirmar la fecha y la vigencia del 96174-2025 ("Ver detalles"). Si está vigente, PALMA REAL podría pedir volver al catálogo con la ficha actualizada. Si se emitió después del 01/12/2025, hubo un periodo sin HACCP vigente.
+
 ---
 
 ## 2. ABS BIENES & SERVICIOS E.I.R.L. – Acreditación CAMPECHANO
