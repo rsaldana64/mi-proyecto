@@ -81,6 +81,8 @@ La observación es del **29/09/2026, 5:24 p. m.**: *"Ficha-producto subsanada en
 
 **Confirmado (14/12/2026):** el Exp. 96174-2025-CH corresponde a la **R.D. N.° 8629-2025/DCEA/DIGESA/SA**, emitida el **13/11/2025** (validación otorgada, vigencia de 2 años, hasta aprox. el **13/11/2027**). **Se renovó antes del vencimiento, así que no hubo periodo sin HACCP.** El incumplimiento fue **no actualizar la ficha** (numeral 8.6 de la Directiva 004-2023), no la falta de HACCP. Es probable que PALMA REAL **vuelva al catálogo** cuando actualice la ficha con la R.D. 8629-2025. **Resolución revisada:** cubre la línea de **refinado y envasado de aceite de soya** (Plan HACCP SAC-P2-HACCP v26). La solicitud se presentó el 15/10/2025 y hubo inspecciones el 31/10 y el 04/11/2025. Copia en `anexos_haccp/RD_8629-2025_DCEA_DIGESA_SA.pdf`.
 
+**14/12/2026: listado de Acuerdos de Adhesión** (4,802 registros, sin cambios desde el 10/12). **AGROINDUSTRIAS INTEGRADAS S A (RUC 20100376203) no figura.** Para volver al catálogo, a PALMA REAL no le basta actualizar el HACCP: necesita además el Acuerdo de Adhesión. Las solicitudes de acreditación están suspendidas hasta el 31/01/2027 (comunicado del 20/11/2026, ver 5-B). Lo más probable es que **no regrese antes de febrero de 2027**, salvo que ya tuviera la acreditación y solo le falte el acuerdo. En aceite vegetal, solo 7 marcas tienen el acuerdo; de ellas, solo SABORES DEL CAMPO y DOÑA VILLA figuran como proveedores del catálogo.
+
 ---
 
 ## 2. ABS BIENES & SERVICIOS E.I.R.L. – Acreditación CAMPECHANO
