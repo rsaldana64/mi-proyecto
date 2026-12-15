@@ -32,7 +32,8 @@ Dirección fiscal de Protección Regional, según el usuario: Calle López de Ay
 El reenvío automático por filtro de Gmail normalmente conserva el remitente original, así que la búsqueda fija debería encontrar los avisos reenviados. Igual se mantiene una **búsqueda extra por texto**: esos mismos dominios dentro del texto de los correos que llegan desde las 4 cuentas.
 
 **Por confirmar:** en la primera revisión que tenga un aviso reenviado, anotar aquí cuál de las dos búsquedas lo encontró (la fija, la extra o ambas).
-- Resultado (12/12/2026): **ambas.** Los primeros correos reenviados (OECE "Oportunidades de Negocio", 12/12/2026, dirigidos a serviciosbartek@gmail.com y licitaciones@forestalesdaxsa.com.pe) salieron en la búsqueda fija (conservan el remitente oportunidades@oece.gob.pe) y en la extra (por "Para"). El reenvío de Bartek y de DAXSA/Forestales queda comprobado. Aún sin prueba: ABS, Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com.
+- Resultado (12/12/2026): **ambas.** Los primeros correos reenviados (OECE "Oportunidades de Negocio", 12/12/2026, dirigidos a serviciosbartek@gmail.com y licitaciones@forestalesdaxsa.com.pe) salieron en la búsqueda fija (conservan el remitente oportunidades@oece.gob.pe) y en la extra (por "Para"). El reenvío de Bartek y de DAXSA/Forestales queda comprobado. Aún sin prueba: Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com.
+- Resultado (15/12/2026): **ambas** también para **ABS**. Los primeros correos reenviados desde abs.comercial2@gmail.com (SUNAT, 14/12/2026 noche: GRE EG07-19 y Factura E001-61, que no son avisos) salieron en la búsqueda fija (remitente @correo.sunat.gob.pe) y en la extra (por "Para"). El reenvío de ABS, con el dominio sunat.gob.pe, queda comprobado.
 
 | Fecha | Cambio en la búsqueda |
 |---|---|
@@ -233,6 +234,41 @@ Ejecución manual pedida por el usuario para comprobar que la notificación lleg
 - Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence.
 - DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta en el correo.
 - Trujillo (Exp. 60699-2026-MPT-1) y Defensoría (trámite 0092026000676): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-15 (automática)
+
+**Búsquedas (desde 14/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 4 hilos nuevos: OECE Oportunidades del 15/12, 2 correos de SUNAT para ABS (14/12 noche) y 24 invitaciones de Lima Compra (14/12).
+- Extra (remitente, "Para" o texto con esos dominios, en las 7 cuentas) → los hilos de OECE y SUNAT; nada más.
+- 2-B (munitrujillo, defensoria) → 2 correos nuevos de la Defensoría (14/12).
+
+**Avisos de empresas: ninguno.**
+
+**Descartado:**
+- 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 15/12 (16 procesos para serviciosbartek@gmail.com y 1 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+- 24 invitaciones a convocatoria de Lima Compra del 14/12 (EMAPE y SAT: ventiladores, cemento, termonebulizador, agua de mesa, varas de fierro, etc.). Son ventas.
+- SUNAT – ABS (RUC 20608727583): "Emisión de GRE Remitente EG07-19" y "Factura Electrónica E001-61" (14/12). Son comprobantes, no se avisan. Sí sirven para comprobar que el reenvío de ABS funciona (ver Configuración, punto 2).
+
+**2-B – Defensoría (caso personal):**
+
+| Fecha | Entidad | De qué trata | ¿Exige respuesta? | Plazo |
+|---|---|---|---|---|
+| 14/12/2026 | Defensoría del Pueblo – Mesa de Partes Virtual | Trámite virtual 009-2026-000676 (Carta 002-2026) **aprobado** en la sede La Libertad; registrado con N.° de ingreso 0092026002387 (12/12/2026) | No | — |
+| 14/12/2026 | Defensoría del Pueblo | Documento **derivado** a la Oficina Defensorial de La Libertad (ingreso 2026-002387-LA LIBERTAD; asunto: cableado aéreo en desuso, Ley 31595) | No | — |
+
+Es la aprobación de la recepción del trámite (pasa a la oficina que lo atenderá), todavía no una respuesta de fondo. Trujillo (Exp. 60699-2026-MPT-1): sin respuesta nueva.
+
+**Reenvíos:** ABS comprobado desde el 14/12/2026. Siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com; las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta en el correo.
+- Defensoría: esperar respuesta de fondo de la Oficina Defensorial de La Libertad. Trujillo: sin respuesta.
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
