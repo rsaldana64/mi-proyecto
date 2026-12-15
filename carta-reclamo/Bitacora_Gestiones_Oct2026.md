@@ -182,6 +182,8 @@ Firma: Richard Saldaña Ávalos (Licitaciones) · Correo: licitaciones@forestale
 
 **27/10/2026:** el formulario de la mesa de partes virtual de AGRO RURAL no valida el correo. Alternativas: usar un Gmail, llamar al (511) 205-8030 o presentarla en físico en Jr. Cahuide 805, Jesús María.
 
+**15/12/2026:** la reiteración se actualiza a la **CARTA N.° 15122026-1-FORESTALES DAXSA S.A.C.** (6 folios: 3 de la carta y 3 de la Carta 00256 con la 420-2023). Mesa de partes: intranet.agrorural.gob.pe/mesadepartes (el correo mesadepartesvirtual@agrorural.gob.pe dejó de recibir documentos el 16/06/2025).
+
 **Pendiente:** enviar la reiteración y anotar su registro. Si no hay respuesta en 10 días hábiles (~10/11/2026): apelar ante el Tribunal de Transparencia y presentar una queja al superior.
 
 ## 1-B. BARTEK – ACUERDO DE ADHESIÓN FORMALIZADO

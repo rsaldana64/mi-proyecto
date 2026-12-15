@@ -1,6 +1,6 @@
-Trujillo, 24 de noviembre de 2026
+Trujillo, 15 de diciembre de 2026
 
-**CARTA N.° 24112026-FORESTALES DAXSA S.A.C.**
+**CARTA N.° 15122026-1-FORESTALES DAXSA S.A.C.**
 
 Señor
 **CPC EMERSON INCA HUAMÁN**
@@ -20,7 +20,7 @@ b) Carta N.° 420-2023-MIDAGRI-DVDAFIR-AGRORURAL-DE/UA, del 08 de septiembre de 
 
 De nuestra consideración:
 
-**FORESTALES DAXSA S.A.C.** se dirige a usted para **reiterar** la solicitud de la referencia a), que **no ha sido atendida** pese a haber transcurrido **casi dos meses** desde su presentación (28/09/2026).
+**FORESTALES DAXSA S.A.C.** se dirige a usted para **reiterar** la solicitud de la referencia a), que **no ha sido atendida** pese a haber transcurrido **más de dos meses y medio** desde su presentación (28/09/2026), en exceso del plazo legal de diez (10) días hábiles.
 
 **1. Lo que solicitamos**
 
