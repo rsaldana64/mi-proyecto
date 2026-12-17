@@ -39,3 +39,5 @@ Desde noviembre de 2026 (fichas de PALMA REAL excluidas) DELISOYA crece: Oct S/ 
 - ECOLIMP es el principal comprador de DELISOYA (15,976 unidades en la conciliación), pero en 5 L vende DELISOYA entre **S/ 37.50 y S/ 41.00** (Marina, Chota, Víctor Larco, nov–dic 2026).
 - DEL CIELO en 5 L se vende entre **S/ 34.30 y S/ 36.50** (MARJOL, JM Consultora). **En 5 L, DELISOYA está S/ 2–5 por encima.** En 1 L no aparece competencia.
 - Acción: preguntar a ECOLIMP por qué eligió DEL CIELO (precio de compra, stock o vida útil) y revisar con Comercial Invictus el precio del 5 L.
+- **Dato del usuario (17/12):** Bartek le daba a ECOLIMP un **precio especial de S/ 33.53 por el 5 L**, y aun así eligió DEL CIELO. Si ECOLIMP vendió a S/ 35.20, DEL CIELO le habría costado probablemente menos de S/ 33.50, o le dio otra ventaja (crédito, stock en la zona o despacho). Ya no es solo un tema de precio: ECOLIMP no es un distribuidor fiel.
+- Siguiente paso: no depender solo de ECOLIMP. Ofrecer DELISOYA 5 L a MARJOL y JM CONSULTORA, que hoy venden DEL CIELO entre S/ 34.30 y S/ 36.50, y reforzar a CYAM, COMPUSUR y WATUCHI.
