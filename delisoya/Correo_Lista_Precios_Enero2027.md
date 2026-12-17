@@ -25,13 +25,13 @@ Reciban un cordial saludo de **SERVICIOS BARTEK E.I.R.L.**, representante autori
 
 Les compartimos nuestra lista de precios vigente desde el **01 de enero de 2027**. Es la misma para todos nuestros distribuidores:
 
-| Presentación | Precio por unidad (incluye IGV) |
-|---|---|
-| Botella 900 ml | S/ 6.80 |
-| Botella 1 L | S/ 7.20 |
-| Galonera 5 L | S/ 35.00 |
-| Balde 18 L | S/ 133.00 |
-| Balde 20 L | S/ 153.00 |
+| Presentación | Precio por unidad (incluye IGV) | Precio por caja (incluye IGV) |
+|---|---|---|
+| Botella 900 ml | S/ 6.80 | S/ 81.60 (12 unid.) |
+| Botella 1 L | S/ 7.20 | S/ 86.40 (12 unid.) |
+| Galonera 5 L | S/ 35.00 | S/ 140.00 (4 unid.) |
+| Balde 18 L | S/ 133.00 | — |
+| Balde 20 L | S/ 153.00 | — |
 
 **Condiciones:**
 - Precio único, sin escala por cantidad.
