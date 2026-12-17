@@ -62,6 +62,14 @@ _Creada el 12/12/2026._ Es una tarea programada llamada "Revisa avisos diario" q
 **Aviso:** notificación de la app de Claude en el celular. La primera línea dice 🔴 AVISOS, 📌 AVISOS o "Sin avisos nuevos".
 **Estado (12/12/2026):** el usuario ya agregó el conector de Gmail (verificado) y el repositorio rsaldana64/mi-proyecto. La primera ejecución será hoy, sábado 12/12/2026, a las 7:40 a. m.
 
+### 2-D. Comunicados web (desde 17/12/2026)
+Muchos comunicados de reglas **solo se publican en la web y no llegan por correo**. En cada revisión se consulta también:
+- PERÚ COMPRAS: https://www.gob.pe/institucion/perucompras/noticias?sheet=1&sort_by=recent
+- OECE (SEACE y RNP): https://www.gob.pe/institucion/oece/noticias?sheet=1&sort_by=recent
+
+Se leen las noticias publicadas desde la última revisión. **Solo se anotan los comunicados que cambian reglas o plazos** para proveedores o representantes de marca: acreditación, fichas-producto, acuerdos marco, catálogos, RNP, SEACE, sanciones, garantías, mantenimientos que impidan presentar algo a tiempo. Eventos, premios, capacitaciones y notas de prensa se ignoran. Para cada comunicado se indica a qué empresa afecta, si exige algo y el plazo.
+Punto de partida: PERÚ COMPRAS revisado hasta el 15/12/2026. OECE: en la primera revisión, mirar los últimos 30 días.
+
 ### 3. Cómo identificar la empresa
 Se mira en este orden: (a) el campo "Para"; (b) la cuenta original a la que llegó el correo antes del reenvío; (c) el RUC o la razón social dentro del texto. Si no se puede saber: **"empresa por confirmar"**.
 Si llega por licitaciones@forestalesdaxsa.com.pe y no trae RUC ni razón social, puede ser DAXSA o Forestales Daxsa: se anota como "empresa por confirmar (DAXSA o Forestales)".
