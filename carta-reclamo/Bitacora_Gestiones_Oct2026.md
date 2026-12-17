@@ -111,6 +111,8 @@ RUC 20608727583 · Titular Gerente: Abby Gabriela Bueno Saldaña (DNI 48054321)
 1. **Apelación.** Argumento principal: el Anexo 4 de los titulares es una **ratificación** de la representación de STYWI, y conforme al **art. 162 del Código Civil** tiene **efecto retroactivo**. A eso se suman los principios de informalismo, verdad material y eficacia (TUO 27444). La resuelve el superior jerárquico.
 2. **Nueva solicitud de acreditación**, ya con el Anexo 4 de ambos titulares. Las acreditaciones están suspendidas hasta el 31/01/2027 (comunicado del 20/11), así que iría desde febrero de 2027, en los catálogos nuevos.
 
+**17/12/2026 – DECISIÓN:** no se apela. Se presentará una **nueva solicitud en febrero de 2027**, con **documentos nuevos con fecha actual**: Anexo 4 firmado por ambos titulares, sus DNI y los demás requisitos según las reglas de los catálogos nuevos. Recordatorio programado para el **01/02/2027**.
+
 ---
 
 ## 3. ABS BIENES & SERVICIOS E.I.R.L. – Deuda de la Municipalidad Provincial de Huaura – Huacho
