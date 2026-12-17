@@ -29,7 +29,7 @@ Les compartimos nuestra lista de precios vigente desde el **01 de enero de 2027*
 |---|---|
 | Botella 900 ml | S/ 6.40 |
 | Botella 1 L | S/ 7.20 |
-| Galonera 5 L | S/ 34.90 |
+| Galonera 5 L | S/ 35.00 |
 | Balde 18 L | S/ 127.40 |
 | Balde 20 L | S/ 144.00 |
 
