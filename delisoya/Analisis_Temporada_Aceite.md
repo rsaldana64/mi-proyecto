@@ -32,3 +32,10 @@ Desde noviembre de 2026 (fichas de PALMA REAL excluidas) DELISOYA crece: Oct S/ 
 - Las últimas órdenes de PALMA REAL son del 02 al 12/11/2026 (proveedor MARJOL). La exclusión temporal es del 06/11, así que alguna orden pudo emitirse después: verificar.
 - **DEL CIELO sigue vendiendo en diciembre** (MARJOL y JM CONSULTORA, ficha FT 085), aunque la marca no figura en el listado de Acuerdos de Adhesión del 10/12. Puede que su representante figure con otro nombre de marca, o que la falta del acuerdo no bloquee fichas ya ofertadas en este catálogo. Verificar antes de usarlo como argumento.
 - Grandes compradores de PALMA REAL a captar en febrero y agosto: Marina de Guerra del Perú, universidades nacionales (Enrique Guzmán y Valle, Jorge Basadre) y DIRIS Lima Centro.
+
+## Alerta 17/12/2026: ECOLIMP vendió DEL CIELO
+
+- **Universidad Nacional San Luis Gonzaga (Ica):** GRUPO ECOLIMP E.I.R.L. vendió **3,160 unidades de DEL CIELO** (5 L) a **S/ 35.20** con IGV, sin flete (aprox. S/ 111 mil). La orden aún no está en el maestro del 14/12; el dato sale de una captura del usuario.
+- ECOLIMP es el principal comprador de DELISOYA (15,976 unidades en la conciliación), pero en 5 L vende DELISOYA entre **S/ 37.50 y S/ 41.00** (Marina, Chota, Víctor Larco, nov–dic 2026).
+- DEL CIELO en 5 L se vende entre **S/ 34.30 y S/ 36.50** (MARJOL, JM Consultora). **En 5 L, DELISOYA está S/ 2–5 por encima.** En 1 L no aparece competencia.
+- Acción: preguntar a ECOLIMP por qué eligió DEL CIELO (precio de compra, stock o vida útil) y revisar con Comercial Invictus el precio del 5 L.
