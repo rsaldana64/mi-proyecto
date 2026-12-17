@@ -1,6 +1,6 @@
 # Correo a distribuidores – Lista de precios DELISOYA, enero 2027
 
-**Enviar:** primeros días de enero de 2027, desde serviciosbartek@gmail.com, **un correo por cliente** (no en copia masiva).
+**Enviar:** primeros días de enero de 2027, desde serviciosbartek@gmail.com, **un solo correo con todos los distribuidores en copia oculta (CCO)**; en "Para" va el propio correo de Bartek.
 **Destinatarios:** todos los distribuidores con el mismo precio, sin trato preferente. ECOLIMP pasa a ser un cliente más (decisión del 17/12/2026).
 
 | Cliente | Formatos que compra (2026) |
@@ -19,7 +19,7 @@
 
 **Asunto:** DELISOYA – Lista de precios para distribuidores, enero 2027
 
-Estimados señores de **[CLIENTE]**:
+Estimados señores distribuidores:
 
 Reciban un cordial saludo de **SERVICIOS BARTEK E.I.R.L.**, representante autorizado de la marca **DELISOYA** en el Catálogo Electrónico de PERÚ COMPRAS (Acuerdo Marco EXT-CE-2024-18, categoría Aceite Vegetal).
 
