@@ -63,7 +63,7 @@ _Creada el 12/12/2026._ Es una tarea programada llamada "Revisa avisos diario" q
 **Estado (12/12/2026):** el usuario ya agregó el conector de Gmail (verificado) y el repositorio rsaldana64/mi-proyecto. La primera ejecución será hoy, sábado 12/12/2026, a las 7:40 a. m.
 
 ### 2-D. Comunicados web (desde 17/12/2026)
-Muchos comunicados de reglas **solo se publican en la web y no llegan por correo**. En cada revisión se consulta también:
+Muchos comunicados de reglas **solo se publican en la web y no llegan por correo**. **Se revisan una vez por semana, los lunes** (decisión del usuario del 17/12/2026), y cubren todo lo publicado desde la última revisión web. Los correos se siguen revisando todos los días. Las páginas son:
 - PERÚ COMPRAS: https://www.gob.pe/institucion/perucompras/noticias?sheet=1&sort_by=recent
 - OECE (SEACE y RNP): https://www.gob.pe/institucion/oece/noticias?sheet=1&sort_by=recent
 
