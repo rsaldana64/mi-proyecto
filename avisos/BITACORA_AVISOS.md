@@ -295,3 +295,19 @@ Es la aprobación de la recepción del trámite (pasa a la oficina que lo atende
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-17: comunicados de PERÚ COMPRAS en la web (gob.pe)
+
+**Origen:** el usuario mostró el comunicado del 06/11/2026 sobre el plazo para registrar requerimientos. Estos comunicados se publican en www.gob.pe/institucion/perucompras/noticias y **no llegan por correo**, así que la revisión diaria no los veía. Se revisaron los comunicados del 27/10 al 15/12/2026.
+
+| Fecha | Comunicado | A quién afecta | ¿Exige algo? |
+|---|---|---|---|
+| 20/11/2026 | **Suspensión de solicitudes de acreditación y de registro de nuevas fichas-producto hasta el 31/01/2027.** Aplica a los catálogos de bienes cuya vigencia termina el 31/01/2027. Excepciones (sí permiten fichas nuevas): EXT-CE-2024-2 Equipos multimedia, EXT-CE-2024-14 Luminarias, EXT-CE-2024-17 Bebidas no alcohólicas, EXT-CE-2024-18 Cereales, arroz, aceites, azúcares y menestras | **DAXSA/Forestales:** explica por qué no responden la acreditación de FD FORESTALES DAXSA (EXT-CE-2024-16 no está en las excepciones). **Bartek:** las fichas nuevas de SQP-MIKROVAL quedarían bloqueadas hasta el 31/01/2027, salvo que su catálogo esté en las excepciones. Revisar también DELISOYA y CAMPECHANO según su catálogo | No exige respuesta. Hay que replanificar: la acreditación de DAXSA no avanzará antes del 31/01/2027 |
+| 30/11/2026 | Plazos de plomo en pinturas (EXT-CE-2024-12): autorización sanitaria de DIGESA, documento de concentración de plomo y proyecto de etiqueta. Vence el **04/12/2026 para pintura arquitectónica** y el **04/06/2027 para pintura vial** | **Cassarino** (UNIVERSAL COLORS) | Ya atendido: carta presentada el 04/12 (Exp. 2026-0010917, chat de cartas). Queda pintura vial hasta el 04/06/2027 |
+| 20/11/2026 | Pluralidad de ofertas: una ficha-producto con menos de 3 ofertas se declara no adjudicada y se suspende | Representantes de marca (Bartek, Cassarino) | No. Vigilar que sus fichas tengan 3 ofertas o más |
+| 30/10/2026 | Comunicado N.° 64-2026: con el Acuerdo de Adhesión se registran fichas nuevas en los **últimos 10 días calendario de cada mes**; los proveedores ofertan en los **9 primeros días** del mes siguiente. Las fichas de junio y julio de 2026 quedaron "inactivas" y deben registrarse de nuevo | Bartek, Cassarino, ABS | Quedó en pausa en parte por la suspensión del 20/11 |
+| 06/11 y 10/12/2026 | Las entidades registran requerimientos en los catálogos solo hasta el 11/12/2026 (cierre del año fiscal) | Todas, como proveedores | No. Se esperan pocas órdenes de compra nuevas por catálogo hasta enero |
+
+**Sin alertas en rojo.** Nada de esto da un plazo nuevo de 3 días hábiles o menos.
