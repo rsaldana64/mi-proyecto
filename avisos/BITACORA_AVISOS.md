@@ -344,3 +344,38 @@ Es la aprobación de la recepción del trámite (pasa a la oficina que lo atende
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-18 (automática)
+
+**Búsquedas (desde 17/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 2 hilos nuevos: la Resolución Directoral de PERÚ COMPRAS para ABS (17/12, 9:02 a. m. de Lima, llegó después de la revisión de ayer) y 4 correos de oportunidades@oece.gob.pe del 18/12.
+- Extra (remitente, "Para" o texto con esos dominios, en las 7 cuentas) → los mismos 2 hilos; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos nuevos:**
+
+| Fecha correo | Empresa | Entidad | De qué trata | ¿Exige respuesta? | Plazo / fecha límite |
+|---|---|---|---|---|---|
+| 17/12/2026 | ABS Bienes & Servicios (RUC 20608727583), a abs.comercial2@gmail.com | PERÚ COMPRAS – DCEME (administrador.acuerdos@perucompras.gob.pe) | 📌 **Resolución Directoral N.° 000067-2026-PERÚ COMPRAS-DCEME (15/12/2026): declara IMPROCEDENTE la reconsideración** de ABS contra el Formato N.° 216-2026-ARM (marca CAMPECHANO: Azúcar y Arroz pilado, NO ACREDITADO). Motivo: la Carta de Acreditación de los titulares (17/11/2026) es posterior a la solicitud, la subsanación y el oficio, así que no la aceptan como "nueva prueba"; dicen que la reconsideración no es un segundo plazo de subsanación. Adjunta el Informe N.° 000851-2026-DCEME-UFCE | Opcional: **recurso de apelación** (no agota la vía administrativa). El correo pide acuse de recibo | **15 días hábiles**, contados desde el 18/12/2026 → vence el **lunes 11/01/2027** (descontando el 25/12 y el 01/01). Si el 24/12 y el 31/12 se declaran no laborables para el sector público, el plazo podría correr hasta el 13/01, pero conviene tomar el 11/01 |
+
+**Notas sobre el aviso de ABS:**
+- Si se apela, hace falta una carta: se hace en el chat "Perú Compras y cartas".
+- Otra opción para evaluar en ese chat: presentar una solicitud de acreditación nueva, ya con la carta firmada por los dos titulares. Según el comunicado del 20/11/2026, el catálogo EXT-CE-2024-18 (Cereales, arroz, aceites, azúcares y menestras) es una de las excepciones a la suspensión, así que ahí sí se aceptarían solicitudes.
+- La resolución llegó antes de lo previsto en README.md (se esperaba hacia el 05/01/2027).
+
+**SUNAT:** nada para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 18/12 (15 procesos para serviciosbartek@gmail.com y 1 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- ABS – CAMPECHANO: decidir si se apela (hasta el 11/01/2027) o se presenta una solicitud nueva.
+- Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence; revisar la cuenta desde el 22/12.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
