@@ -207,6 +207,15 @@ Firma: Richard Saldaña Ávalos (Licitaciones) · Correo: licitaciones@forestale
 
 **01/12/2026: CORREGIDO.** El listado oficial ya muestra a SERVICIOS BARTEK E.I.R.L. con las **8 categorías**: DELISOYA, MOBIS (silla fija, silla giratoria, butacas para auditorio, butaca para espera y silla plegable), SQP-MIKROVAL (desinfectantes) y SRB (neumáticos para vehículos pesados). La ampliación de la queja **ya no es necesaria**. Pendiente: confirmar con un proveedor que MOBIS se vea en el periodo del 01 al 09/12, y subsanar SQP-MIKROVAL en el próximo periodo habilitado (últimos 10 días de diciembre) si la plataforma no lo permite antes.
 
+**16/12/2026 – OFICIO N.° 009196-2026-PERÚ COMPRAS-DCEME** (responde la Carta 16102026-1, Exp. 2026-0009198). Copia en `anexos_mobis/`.
+- **a)** Las 22 fichas MOBIS se migraron al EXT-CE-2025-11 el 21/11/2025 y hoy están OFERTADAS.
+- **b)** Para saber qué proveedores ofertaron, hay que pedirlo por el **Portal de Transparencia**.
+- **c)** **No hubo un acto individual** que deshabilitara las fichas: la falta de habilitación se debió al Acuerdo de Adhesión pendiente. Se suscribió el 20/11/2026 y las fichas quedaron habilitadas del 01 al 09/12.
+- **d)** Para las **otras marcas** del acuerdo, la DCEME pide que le indiquen **cuáles son** para verificarlas.
+- **e)** El acuerdo está formalizado (comunicado por correo el 23/11).
+
+**Oportunidad:** responder el punto d) con las **3 fichas SQP-MIKROVAL observadas** (2007274, 2298513, 2298514) y pedir que se habilite su subsanación en el periodo del **21 al 31/12/2026**.
+
 **01/12/2026: MOBIS CONFIRMADO.** Un proveedor confirma que las fichas MOBIS ya se ven para ofertar en el periodo del 01 al 09/12. **Caso MOBIS cerrado.**
 
 **01/12/2026 (10:45): correo a acreditacionrm@perucompras.gob.pe (SQP-MIKROVAL).** Asunto: *"Habilitación de subsanación de Fichas-Producto SQP-MIKROVAL"*. Se agradece la corrección del listado y se informa que en el periodo del 21 al 30/11 la plataforma no permitió subsanar las fichas 2007274, 2298513 y 2298514 porque el registro no estaba actualizado. Se pide: (1) habilitar la subsanación de forma excepcional, a la brevedad o en el periodo del 21 al 31/12/2026; (2) confirmar si la suspensión del 20/11 (hasta el 31/01/2027) alcanza a la subsanación de fichas ya existentes. Se adjunta captura de la plataforma: las 3 fichas OBSERVADO, con el aviso *"Estado Convenio: OPERACIONES, las fichas ingresadas estarán habilitadas en la siguiente convocatoria del Convenio"*. **Próximo paso:** si no responden, intentar subsanar del 21 al 31/12.
