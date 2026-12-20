@@ -379,3 +379,38 @@ Es la aprobación de la recepción del trámite (pasa a la oficina que lo atende
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-20 (automática)
+
+**Nota:** no hay anotada una revisión del 19/12/2026 (esa ejecución no dejó registro en la rama). Por eso esta revisión cubre desde el 18/12/2026.
+
+**Búsquedas (desde 18/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 4 hilos: el Oficio de PERÚ COMPRAS para Bartek (18/12, 4:04 p. m. de Lima, después de la revisión de ese día) y los correos de oportunidades@oece.gob.pe del 18, 19 y 20/12 (el del 18/12 ya estaba anotado).
+- Extra (remitente, "Para" o texto con esos dominios, en las 7 cuentas) → los mismos hilos; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos nuevos:**
+
+| Fecha correo | Empresa | Entidad | De qué trata | ¿Exige respuesta? | Plazo / fecha límite |
+|---|---|---|---|---|---|
+| 18/12/2026 | Servicios Bartek (RUC 20610900551), a serviciosbartek@gmail.com | PERÚ COMPRAS – DCEME (correspondencia@perucompras.gob.pe) | 📌 **Oficio N.° 009196-2026-PERÚ COMPRAS-DCEME (16/12/2026)**, responde la Carta 16102026-1 (Exp. 2026-0009198) sobre las 22 fichas MOBIS y el Acuerdo de Adhesión. Dice: (a) las 22 fichas MOBIS se migraron de EXT-CE-2024-11 a EXT-CE-2025-11 el 21/11/2025 y hoy están en estado OFERTADA; (b) la información sobre ofertas de proveedores debe pedirse por el Portal de Transparencia y Acceso a la Información; (c) no hubo acto individual de deshabilitación: las fichas no recibían ofertas porque faltaba el Acuerdo de Adhesión, que Bartek suscribió el 20/11/2026, y se habilitaron para ofertas del 1 al 9/12/2026; (d) si hay fichas de **otras marcas** con el mismo problema, Bartek debe indicar cuáles; (e) el Acuerdo de Adhesión está formalizado (comunicado por correo del 23/11/2026). Recuerda que las fichas nuevas se registran en los últimos 10 días de cada mes, salvo en los catálogos suspendidos por el Comunicado 074-2026 (hasta el 31/01/2027) | No exige respuesta con plazo. El correo pide confirmar la recepción (no lo hacemos desde aquí). **Opcional:** carta indicando las fichas de otras marcas (SQP-MIKROVAL, DELISOYA, SRB) para que las verifiquen, o pedido por Transparencia; se hace en el chat "Perú Compras y cartas" | Sin plazo |
+
+**SUNAT:** nada para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** correos OECE "Notificaciones de Oportunidades de Negocio" del 19/12 y del 20/12 (14 procesos por día para serviciosbartek@gmail.com y 1 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Comunicados web:** hoy es domingo; se revisan los lunes.
+
+**Reenvíos:** siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- Bartek – MOBIS: decidir si se responde el punto (d) del Oficio 009196-2026 (fichas de otras marcas). Sin plazo.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- Protección Regional – devolución de garantía IM-CE-2020-10: abono esperado entre el 22/12 y el 30/12/2026. Aún no vence; revisar la cuenta desde el martes 22/12.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
