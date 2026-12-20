@@ -10,7 +10,7 @@
 | `carta-reclamo/escalamiento/` | Bartek: queja, OCI/Contraloría, Acuerdo de Adhesión y documentos de PERÚ COMPRAS. |
 | `carta-reclamo/cassarino/` | Cassarino Group: Acuerdo de Adhesión y cartas sobre plomo en pinturas (Exp. 2026-0010917). |
 | `carta-reclamo/huacho/` | ABS: deuda de la Municipalidad de Huaura – Huacho (carta notarial). |
-| `carta-reclamo/daxsa/` · `forestales/` | DAXSA y Forestales Daxsa (AGRO RURAL). |
+| `carta-reclamo/daxsa/` · `forestales/` | DAXSA y Forestales Daxsa (AGRO RURAL). Resumen: `carta-reclamo/RESUMEN_FORESTALES_DAXSA.md`. |
 | `carta-reclamo/anexos*/` | Capturas, oficios y anexos de cada caso. |
 | `delisoya/` | DELISOYA: calculadora de precios, plantilla de carta de originalidad, carta a logística, requisitos de entrega, modelos de DJ, registro de cartas y conciliación Estado vs. Bartek. |
 | `sunat/` | SUNAT de ABS y BARTEK: `BITACORA_SUNAT.md` (ventas, compras, deudas, 621, pendientes al 29/11/2026). Los Excel de facturas van en Drive `CLAUDE/SUNAT/`. |
