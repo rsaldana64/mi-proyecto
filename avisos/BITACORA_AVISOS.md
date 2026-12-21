@@ -414,3 +414,42 @@ Es la aprobación de la recepción del trámite (pasa a la oficina que lo atende
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-21 (automática)
+
+**Búsquedas (desde 20/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 2 hilos nuevos del 21/12: 4 correos de oportunidades@oece.gob.pe y 1 de PERÚ COMPRAS "Recupera tu clave" para Bartek. El hilo OECE del 20/12 ya estaba anotado.
+- Extra (remitente, "Para" o texto con esos dominios, en las 7 cuentas) → los mismos hilos; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado:**
+- 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 21/12 (14 procesos para serviciosbartek@gmail.com y 1 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+- PERÚ COMPRAS (administrador.acuerdos@perucompras.gob.pe), 21/12, 6:46 a. m. de Lima: código de verificación para iniciar sesión de Servicios Bartek en Catálogos Electrónicos. No es un aviso. Si nadie de Bartek pidió ese código, conviene revisar quién intentó entrar.
+
+**Comunicados web: revisados hasta 21/12/2026.**
+- PERÚ COMPRAS: nada publicado después del 15/12/2026 (lo último es un reconocimiento de Servir del 15/12 y un evento del 14/12; no son de reglas).
+- OECE (primera revisión, del 21/11 al 21/12/2026): ningún comunicado cambia reglas ni da plazos a nuestras empresas. Para tener en cuenta:
+
+| Fecha | Comunicado | A quién afecta | ¿Exige algo? |
+|---|---|---|---|
+| 25/11/2026 | Acuerdo de Sala Plena N.° 006-2026/TCP (precedente obligatorio): los 4 días hábiles para corregir observaciones a los documentos de firma del contrato (num. 90.3 del Reglamento de la Ley 32069) son un **máximo**; la entidad puede dar menos, con razonabilidad | Bartek y DAXSA/Forestales cuando ganen procesos SEACE | No. Al ganar una buena pro, tener listos los documentos de firma: el plazo para subsanar puede ser menor a 4 días |
+| 04/12/2026 | Mejoras del SEACE de noviembre: avisos por correo al contratista en contratos menores, registro de garantías de pago anticipado, acceso de proveedores exceptuados del RNP a contratos menores, nuevos buscadores de fichas | Todas como proveedores | No |
+| 11/12 y 18/12/2026 | Proyectos de fichas de homologación del MINSA (sondas nasogástricas; sangre oculta en heces; 6 de vendas elásticas). Comentarios hasta el 23/02/2027 | Solo si Protección Regional (PRISMA) vende esos insumos médicos | No |
+
+Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranza de multas del 14/12, que es general).
+
+**Reenvíos:** siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- Protección Regional – devolución de garantía IM-CE-2020-10: el plazo para el abono **empieza mañana, martes 22/12**, y va hasta el 30/12/2026. Revisar la cuenta desde mañana.
+- Bartek – MOBIS: decidir si se responde el punto (d) del Oficio 009196-2026 (fichas de otras marcas). Sin plazo.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
