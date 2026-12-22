@@ -453,3 +453,29 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-22 (automática)
+
+**Búsquedas (desde 21/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo nuevo del 22/12: 4 correos de oportunidades@oece.gob.pe. Los hilos del 20 y 21/12 ya estaban anotados.
+- Extra (remitente o "Para" de las 7 cuentas) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 22/12 (14 procesos para serviciosbartek@gmail.com y 2 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- Protección Regional – devolución de garantía IM-CE-2020-10: **hoy empieza** el periodo estimado del abono (22/12 al 30/12/2026). Aún no vence; revisar la cuenta. Si al 30/12 no llegó, consultar a informes@perucompras.gob.pe.
+- Bartek – SQP-MIKROVAL: según README.md, las 3 fichas observadas se subsanan hasta el 31/12/2026, si PERÚ COMPRAS lo permite (puede estar bloqueado por la suspensión del 20/11, según el catálogo).
+- Bartek – MOBIS: decidir si se responde el punto (d) del Oficio 009196-2026 (fichas de otras marcas). Sin plazo.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
