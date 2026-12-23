@@ -479,3 +479,31 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-23 (automática)
+
+**Búsquedas (desde 22/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 2 hilos nuevos: 1 correo de SUNAT para Bartek (22/12, 12:20 p. m. de Lima) y 4 correos de oportunidades@oece.gob.pe del 23/12. Los hilos del 21 y 22/12 ya estaban anotados.
+- Extra (remitente o "Para" de las 7 cuentas) → los mismos hilos; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos de empresas: ninguno.** Nada del Buzón SOL para Bartek, ABS ni PRISMA.
+
+**Descartado:**
+- SUNAT – Bartek (RUC 20610900551): "Factura Electrónica E001-61", emitida por Bartek (22/12). Es un comprobante, no se avisa.
+- 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 23/12 (16 procesos para serviciosbartek@gmail.com y 2 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** el filtro de Bartek también reenvía los correos de sunat.gob.pe (primer correo: 22/12/2026). Siguen sin llegar correos reenviados de Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos (ninguno vencido):**
+- Protección Regional – devolución de garantía IM-CE-2020-10: en el periodo estimado del abono (22/12 al 30/12/2026). Revisar la cuenta. Si al 30/12 no llegó, consultar a informes@perucompras.gob.pe.
+- Bartek – SQP-MIKROVAL: según README.md, las 3 fichas observadas se subsanan hasta el 31/12/2026 (quedan 5 días hábiles después de hoy, sin contar el 25/12), si PERÚ COMPRAS lo permite (puede estar bloqueado por la suspensión del 20/11, según el catálogo).
+- Bartek – MOBIS: decidir si se responde el punto (d) del Oficio 009196-2026 (fichas de otras marcas). Sin plazo.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
