@@ -313,3 +313,18 @@ Para los CEAM de bienes cuya vigencia culmina el **31/01/2027**:
 ---
 
 **Archivos:** todas las cartas (Markdown, Word y PDF) están en el repositorio *rsaldana64/mi-proyecto*, rama *claude/carta-reclamo-compras-6lyf2y*, carpeta *carta-reclamo/*. El paquete de respuesta al OCI con el DNI de Abby se guardó fuera del repositorio por privacidad.
+
+## 24/12/2026 – Comunicado PERÚ COMPRAS "Optimización de los CEAM de bienes" (21/12/2026, 9:02 p. m.)
+
+Fuente: gob.pe/institucion/perucompras/noticias/1491046. Previo a la **extensión de vigencia desde el 01/02/2027**:
+- **Siguen** las fichas **proformadas en los últimos 12 meses** y con **mínimo 3 ofertas vigentes**.
+- **Se excluyen** las fichas de **categorías sin pluralidad de marcas**; no pasan a la extensión.
+- **Se suspende hasta el 31/01/2027 el registro de nuevas fichas** también en EXT-CE-2024-2, 14, 17 y **18 (aceite)**. El 20/11 estos acuerdos eran la excepción; ahora ya no.
+
+Impacto estimado:
+- **DELISOYA (aceite):** la categoría tiene varias marcas. El 5 L se vende mucho y debería seguir si mantiene 3 proveedores ofertando. **Riesgo en 1 L y 20 L** (solo DELISOYA): revisar si se proformaron en 2026 y si tienen 3 ofertas. Cualquier ficha nueva de aceite, recién desde febrero.
+- **MOBIS:** sus 22 fichas recién se ofertan desde diciembre; puede que no tengan proformas de 12 meses. **Riesgo de quedar fuera** de la extensión.
+- **SQP-MIKROVAL y Cassarino (pintura arquitectónica):** fichas suspendidas o sin ventas, también en riesgo.
+- **CAMPECHANO:** confirma que la nueva solicitud va en febrero 2027.
+- Pendiente: ver el listado de fichas que continúan cuando PERÚ COMPRAS lo publique o lo aplique en la plataforma.
+
