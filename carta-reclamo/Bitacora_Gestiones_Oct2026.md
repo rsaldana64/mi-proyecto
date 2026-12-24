@@ -362,3 +362,5 @@ Impacto estimado:
 - "MOBISEAT" que aparece en sillas es otra marca, no MOBIS. Las 22 fichas MOBIS no figuran como ofertadas en el visor público (revisar en la plataforma).
 - El visor no muestra los nombres de los proveedores, solo cuántos ofertan; los nombres se ven dentro de la plataforma con usuario.
 - Referencia de mercado: DEL CIELO tiene 13–17 proveedores por ficha y sigue vendiendo (5 L: 8 órdenes, última 17/12; 900 ml: 6, última 18/12).
+
+**24/12/2026 – MOBIS vuelve a no figurar.** El usuario confirma que la marca MOBIS no aparece en el Visor público (solo muestra fichas ofertadas). Hace 8 días el Oficio 9196 (16/12) decía que las 22 fichas estaban OFERTADAS en el EXT-CE-2025-11. El comunicado del 21/12 trata de la extensión de los acuerdos que vencen el 31/01/2027; **no está claro que alcance al EXT-CE-2025-11**, que es más reciente. No se ha recibido notificación de exclusión. **Pendiente:** ver en la plataforma (usuario bartek.01) el estado y el motivo de cada ficha, y decidir si se envía una carta conciliadora a la DCEME pidiendo el motivo y el sustento, con referencia al Oficio 9196.
