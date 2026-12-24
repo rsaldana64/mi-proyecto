@@ -28,7 +28,7 @@ De nuestra consideración:
 
 **1.1. Primer bloqueo (hasta noviembre de 2026).** Pese a estar acreditados como representantes de la marca MOBIS desde el 10/06/2025 y a tener 22 fichas en estado OFERTADO, los proveedores no podían ofertarlas. Tuvimos que presentar un reclamo, una carta y una queja (referencia c). La causa, según su Dirección, era el Acuerdo de Adhesión pendiente de formalizar por PERÚ COMPRAS, que se formalizó recién el **20/11/2026**.
 
-**1.2. Segundo bloqueo (noviembre de 2026).** Formalizado el acuerdo, el listado oficial de Acuerdos de Adhesión del 25 y 26/11/2026 mostraba a nuestra empresa **solo con la marca DELISOYA**, sin MOBIS. Se corrigió recién el **01/12/2026**, tras nuestras comunicaciones.
+**1.2. Segundo bloqueo (noviembre de 2026).** Formalizado el acuerdo, el listado oficial de Acuerdos de Adhesión del 25 y 26/11/2026 **no incluía la marca MOBIS** en el registro de nuestra empresa. Se corrigió recién el **01/12/2026**, tras nuestras comunicaciones.
 
 **1.3. Confirmación de su Dirección (16/12/2026).** Mediante el Oficio de la referencia a), su Dirección nos informó que las 22 fichas MOBIS **se encontraban en estado OFERTADA** en el EXT-CE-2025-11, que **no existió ningún acto individual** que las deshabilitara y que quedaron habilitadas al formalizarse el acuerdo.
 
@@ -36,7 +36,7 @@ De nuestra consideración:
 
 - En el EXT-CE-2025-11, categorías **silla giratoria** y **silla fija**, con el filtro de estado **"TODOS"**, el sistema muestra: **"No se encontraron registros"**.
 - En la opción **"Productos Inactivos"** tampoco figura ninguna ficha.
-- El **Visor público de Fichas-producto** (información actualizada al 23/12/2026, 08:05 horas) muestra que el EXT-CE-2025-11 Mobiliario en General **sigue vigente, con 4,842 Fichas-producto ofertadas**. El catálogo no ha sido cerrado; sin embargo, en él no aparece ninguna ficha MOBIS, mientras que nuestras fichas de las marcas DELISOYA y SRB, que dependen del mismo Acuerdo de Adhesión, **sí figuran como OFERTADAS**.
+- El **Visor público de Fichas-producto** (información actualizada al 23/12/2026, 08:05 horas) muestra que el EXT-CE-2025-11 Mobiliario en General **sigue vigente, con 4,842 Fichas-producto ofertadas**. El catálogo no ha sido cerrado; sin embargo, en él no aparece ninguna ficha MOBIS.
 
 Nuestras fichas MOBIS **no figuran ni como ofertadas, ni como suspendidas, ni como inactivas**. Hasta la fecha **no hemos recibido ninguna notificación** de PERÚ COMPRAS que explique este cambio. **Desconocemos desde qué fecha dejaron de figurar**, por lo que no sabemos cuántas oportunidades de oferta y contratación se han perdido.
 
@@ -50,7 +50,7 @@ Nuestras fichas MOBIS **no figuran ni como ofertadas, ni como suspendidas, ni co
 
 **2.4. El Comunicado del 21/12/2026 no lo explica.** Según entendemos, ese Comunicado está referido a la **extensión de vigencia** de los Catálogos a partir del **1 de febrero de 2027**. Sus efectos, por lo tanto, no deberían adelantarse al 23/12/2026. Además, no queda claro que alcance al EXT-CE-2025-11 ni que permita eliminar fichas sin dejar registro de ellas, siquiera como inactivas.
 
-**2.5. Trato desigual y perjuicio.** Nuestras otras marcas, sujetas al mismo Acuerdo de Adhesión, siguen ofertadas. Las fichas MOBIS, en cambio, llevan más de un año sin poder ofertarse con normalidad, lo que afecta los principios de **libertad de concurrencia, igualdad de trato y transparencia** de la Ley N.° 32069 y causa un perjuicio económico a nuestra empresa y a los proveedores que trabajan con la marca.
+**2.5. Trato desigual y perjuicio.** Mientras las demás marcas del catálogo de Mobiliario en General se siguen ofertando con normalidad, las fichas MOBIS llevan más de un año sin poder ofertarse de manera continua, lo que afecta los principios de **libertad de concurrencia, igualdad de trato y transparencia** de la Ley N.° 32069 y causa un perjuicio económico a nuestra empresa y a los proveedores que trabajan con la marca.
 
 ## 3. LO QUE SOLICITAMOS
 
