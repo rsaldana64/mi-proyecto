@@ -34,6 +34,7 @@ El reenvío automático por filtro de Gmail normalmente conserva el remitente or
 **Por confirmar:** en la primera revisión que tenga un aviso reenviado, anotar aquí cuál de las dos búsquedas lo encontró (la fija, la extra o ambas).
 - Resultado (12/12/2026): **ambas.** Los primeros correos reenviados (OECE "Oportunidades de Negocio", 12/12/2026, dirigidos a serviciosbartek@gmail.com y licitaciones@forestalesdaxsa.com.pe) salieron en la búsqueda fija (conservan el remitente oportunidades@oece.gob.pe) y en la extra (por "Para"). El reenvío de Bartek y de DAXSA/Forestales queda comprobado. Aún sin prueba: Cassarino, prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com.
 - Resultado (15/12/2026): **ambas** también para **ABS**. Los primeros correos reenviados desde abs.comercial2@gmail.com (SUNAT, 14/12/2026 noche: GRE EG07-19 y Factura E001-61, que no son avisos) salieron en la búsqueda fija (remitente @correo.sunat.gob.pe) y en la extra (por "Para"). El reenvío de ABS, con el dominio sunat.gob.pe, queda comprobado.
+- Resultado (24/12/2026): **ambas** también para **Cassarino**. El primer correo reenviado desde cassarinogroup@gmail.com (Oficio 009314-2026 de PERÚ COMPRAS, 23/12/2026) salió en la búsqueda fija (remitente correspondencia@perucompras.gob.pe) y en la extra (la cuenta va en copia oculta, no en "Para"; `to:` igual la encuentra). El reenvío de Cassarino funciona desde el 23/12/2026.
 
 | Fecha | Cambio en la búsqueda |
 |---|---|
@@ -502,6 +503,47 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - Bartek – SQP-MIKROVAL: según README.md, las 3 fichas observadas se subsanan hasta el 31/12/2026 (quedan 5 días hábiles después de hoy, sin contar el 25/12), si PERÚ COMPRAS lo permite (puede estar bloqueado por la suspensión del 20/11, según el catálogo).
 - Bartek – MOBIS: decidir si se responde el punto (d) del Oficio 009196-2026 (fichas de otras marcas). Sin plazo.
 - ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-24 (automática)
+
+**Búsquedas (desde 23/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 8 hilos nuevos: 1 oficio de PERÚ COMPRAS para Cassarino, 2 acuses de Mesa de Partes y 1 código de verificación para Bartek, 3 comprobantes de SUNAT de ABS y los correos de oportunidades@oece.gob.pe del 24/12.
+- Extra (remitente o destinatario de las 7 cuentas) → los mismos hilos; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos nuevos:**
+
+| Fecha correo | Empresa | Entidad | De qué trata | ¿Exige respuesta? | Plazo / fecha límite |
+|---|---|---|---|---|---|
+| 23/12/2026 | Cassarino Group (RUC 20613312448), a cassarinogroup@gmail.com | PERÚ COMPRAS – DCEME (correspondencia@perucompras.gob.pe) | 📌 **Oficio N.° 009314-2026-PERÚ COMPRAS-DCEME (21/12/2026)**, responde la Carta 03122026-1 (Exp. 2026-0010917, plomo en pinturas, EXT-CE-2024-12, UNIVERSAL COLORS). Dice: (a) **no acepta ampliar el plazo** de Pintura Arquitectónica, que venció el 04/12/2026 (D.S. 007-2025-SA); (b) **no concede de forma expresa la suspensión voluntaria** de las 4 fichas (1909641, 1910274, 2040171 y 2040198): entran al monitoreo general, que puede terminar en Exclusión Temporal (suspensión); (c) cuando haya documentos, se pide la actualización de las fichas por Mesa de Partes con el Anexo N.° 01 en Excel y un PDF por ficha (ficha técnica actualizada, autorización sanitaria de DIGESA, documento de concentración de plomo y proyecto de etiqueta) | No exige respuesta con plazo. El correo pide confirmar la recepción (no se hace desde aquí) | Sin plazo para responder. El plazo de la documentación ya venció el 04/12/2026 |
+| 23/12/2026 (11:34 y 11:50 p. m. de Lima) | Servicios Bartek (RUC 20610900551), a serviciosbartek@gmail.com | PERÚ COMPRAS – Mesa de Partes Digital | Acuse de una solicitud **presentada por Bartek** (S-2026-49723), registrada como **expediente 2026-0011551**: informa que las 22 fichas MOBIS (EXT-CE-2025-11), que el Oficio 009196-2026 daba por OFERTADAS, ya no figuran en la plataforma, y pide su restitución. "Solicitud aprobada" solo significa que fue recibida; no es una respuesta de fondo | No (es un acuse) | — |
+
+**Notas sobre el aviso de Cassarino:**
+- Verificar en la plataforma el estado de las 4 fichas. Si siguen activas, evitar ofertarlas mientras no haya documentos.
+- Si se quiere insistir en la suspensión voluntaria (literal b del numeral 8.5.1 de la Directiva 004-2023), hace falta una carta: se hace en el chat "Perú Compras y cartas".
+
+**SUNAT:** nada del Buzón SOL para Bartek, ABS ni PRISMA.
+
+**Descartado:**
+- SUNAT – ABS (RUC 20608727583): Facturas E001-62 y E001-63 y Nota de Crédito E001-18 (23/12). Son comprobantes, no se avisan.
+- PERÚ COMPRAS, 23/12, 8:29 p. m. de Lima: código de verificación para iniciar sesión de Servicios Bartek. No es un aviso (el mismo día Bartek presentó la solicitud sobre MOBIS).
+- 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 24/12 (17 procesos para serviciosbartek@gmail.com y 2 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** Cassarino comprobado desde el 23/12/2026. Siguen sin llegar correos reenviados de prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com; las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos (ninguno de los que tienen plazo ha vencido):**
+- Bartek – SQP-MIKROVAL: según README.md, las 3 fichas observadas se subsanan hasta el jueves 31/12/2026 (quedan 4 días hábiles después de hoy: 28, 29, 30 y 31/12), si PERÚ COMPRAS lo permite (puede estar bloqueado por la suspensión del 20/11, según el catálogo).
+- Protección Regional – devolución de garantía IM-CE-2020-10: en el periodo estimado del abono (22/12 al 30/12/2026). Revisar la cuenta. Si al 30/12 no llegó, consultar a informes@perucompras.gob.pe.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027) o se presenta una solicitud nueva.
+- Bartek – MOBIS: esperar respuesta al expediente 2026-0011551. El punto (d) del Oficio 009196-2026 (fichas de otras marcas) sigue por decidir, sin plazo.
+- Cassarino – pintura vial: documentación hasta el 04/06/2027.
 - DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
 - Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
