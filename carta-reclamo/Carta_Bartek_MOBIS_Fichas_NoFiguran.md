@@ -99,3 +99,11 @@ Correo: serviciosbartek@gmail.com
 **d) Silla fija – "Productos Inactivos" (20:31 h):** "No se encontraron registros".
 
 ![](anexos_mobis/Captura_23122026_SillaFija_Inactivos.png){width=16cm}
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+**e) Visor público de Fichas-producto – búsqueda "Mobis" (21:54 h):** "No se han encontrado Fichas-producto".
+
+![](anexos_mobis/Captura_23122026_VisorPublico_Mobis.jpg){height=21cm}
