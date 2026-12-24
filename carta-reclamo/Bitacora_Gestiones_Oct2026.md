@@ -373,3 +373,8 @@ Impacto estimado:
 - **23/12/2026, ~23:15 h:** el usuario decide **enviarla esa misma noche** ("no sabemos desde cuándo están desaparecidas"). Se agrega a la carta que se desconoce desde qué fecha dejaron de figurar. Pendiente: número de expediente de mesa de partes.
 - **23/12/2026, 23:31 h:** Bartek **confirmó por correo la recepción del Oficio 9196** (respuesta a correspondencia@perucompras.gob.pe) y avisó que ingresará la carta sobre MOBIS por la Mesa de Partes Digital (mesadepartesdigital.perucompras.gob.pe).
 - **23/12/2026, 23:34:13 h: CARTA N.° 23122026-1 PRESENTADA** por la Mesa de Partes Digital de PERÚ COMPRAS, **solicitud S-2026-49723** (8 folios). Cargo en `anexos_mobis/Cargo_MesaPartes_S-2026-49723.png`; copia presentada en `Carta_Bartek_MOBIS_Fichas_NoFiguran_PRESENTADA_Exp2026-0011551.pdf`. **23/12/2026, 23:50 h: aprobada como Expediente N.° 2026-0011551** (captura en `anexos_mobis/Aprobacion_Exp_2026-0011551.png`). Revisar a diario la plataforma (bartek.01) y el correo. Si no hay respuesta ni restitución en un plazo razonable, preparar queja por defecto de tramitación y aviso al OCI.
+
+**24/12/2026 – Listado de Acuerdos de Adhesión al 24/12/2026:** 4,802 registros, **idéntico al del 14/12** (ni altas ni bajas).
+- **Bartek** sigue con sus 8 categorías: **MOBIS en las 5 de Mobiliario** (silla fija, giratoria, plegable, butaca para espera y butacas para auditorio), SQP-MIKROVAL, SRB y DELISOYA. **La acreditación y el acuerdo de MOBIS siguen vigentes**; lo que falta son las fichas. Esto refuerza el Exp. 2026-0011551.
+- **Cassarino:** UNIVERSAL COLORS en sus 3 categorías.
+- **No figuran:** Agroindustrias Integradas (PALMA REAL), DEL CIELO, CAMPECHANO (ABS), Importadora DAXSA.
