@@ -328,3 +328,17 @@ Impacto estimado:
 - **CAMPECHANO:** confirma que la nueva solicitud va en febrero 2027.
 - Pendiente: ver el listado de fichas que continúan cuando PERÚ COMPRAS lo publique o lo aplique en la plataforma.
 
+**24/12/2026 – Revisión en MAESTRO_CEREALES (órdenes del 24/12/2025 al 14/12/2026, fichas DELISOYA):**
+
+| Ficha | Presentación | Órdenes 12 m | Proveedores distintos | Unidades | Importe S/ | Última |
+|---|---|---|---|---|---|---|
+| DELI20221202 | 1 L | 20 | 5 (ECOLIMP 14, CYAM 3, WATUCHI, COMPUSUR, COCOLO) | 18,628 | 164,442 | 14/12/2026 |
+| DELI20221205 | 20 L | 8 | 4 (MARJOL 4, WATUCHI 2, Gutiérrez Condori, Corporation National Technology) | 203 | 37,069 | 05/08/2026 |
+| DELI20221203 | 5 L | 3 | **1** (solo ECOLIMP) | 1,660 | 63,948 | 07/12/2026 |
+| DELI20221201 | 900 ml | 2 | **2** (WATUCHI, ECOLIMP) | 1,590 | 11,686 | 13/10/2026 |
+| 18 L | — | **0** | — | — | — | sin órdenes |
+
+- Las 4 fichas con código **sí tuvieron proformas/órdenes** en los últimos 12 meses. La categoría (aceite vegetal) tiene varias marcas.
+- El filtro que falta es **3 ofertas vigentes**. El maestro no lo muestra; se ve en la plataforma. Por lo vendido: 1 L y 20 L parecen seguros; **5 L y 900 ml dependen de que haya 3 distribuidores ofertando**; **18 L en riesgo** por no tener órdenes.
+- Corrección: el 5 L DELISOYA no vende mucho por sí mismo; vende el 5 L de PALMA REAL (21 órdenes) y DEL CIELO (7).
+
