@@ -36,7 +36,7 @@ De nuestra consideración:
 
 - En el EXT-CE-2025-11, categorías **silla giratoria** y **silla fija**, con el filtro de estado **"TODOS"**, el sistema muestra: **"No se encontraron registros"**.
 - En la opción **"Productos Inactivos"** tampoco figura ninguna ficha.
-- En el **Visor público de Fichas-producto** de PERÚ COMPRAS no aparece ninguna ficha MOBIS, mientras que nuestras fichas de las marcas DELISOYA y SRB, que dependen del mismo Acuerdo de Adhesión, **sí figuran como OFERTADAS**.
+- El **Visor público de Fichas-producto** (información actualizada al 23/12/2026, 08:05 horas) muestra que el EXT-CE-2025-11 Mobiliario en General **sigue vigente, con 4,842 Fichas-producto ofertadas**. El catálogo no ha sido cerrado; sin embargo, en él no aparece ninguna ficha MOBIS, mientras que nuestras fichas de las marcas DELISOYA y SRB, que dependen del mismo Acuerdo de Adhesión, **sí figuran como OFERTADAS**.
 
 Nuestras fichas MOBIS **no figuran ni como ofertadas, ni como suspendidas, ni como inactivas**. Hasta la fecha **no hemos recibido ninguna notificación** de PERÚ COMPRAS que explique este cambio.
 
