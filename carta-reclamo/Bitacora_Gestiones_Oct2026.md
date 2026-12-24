@@ -344,3 +344,21 @@ Impacto estimado:
 
 
 **24/12/2026 – PALMA REAL frente al comunicado del 21/12:** en el maestro tiene muchas ventas en 12 meses (1 L: 114 órdenes, 18 proveedores, S/ 1.10 M; 5 L: 21 órdenes, 5 proveedores, S/ 1.74 M; última orden 12/11/2026). Pero sus fichas fueron **retiradas el 09/11/2026**, así que no tienen ofertas vigentes. Además, Agroindustrias no tiene Acuerdo de Adhesión, y la acreditación y el registro de fichas de aceite están suspendidos hasta el 31/01/2027. **No entraría automáticamente a la extensión del 01/02/2027.** Para volver necesita Acuerdo de Adhesión + fichas registradas o actualizadas con el HACCP R.D. 8629-2025; lo más probable es que sea desde febrero y con la demora habitual de PERÚ COMPRAS. Ventana para DELISOYA: enero–marzo (Marina de Guerra compra en febrero).
+
+**24/12/2026 – Consulta en el Visor público de Fichas-producto** (buscadorcatalogos.perucompras.gob.pe, datos al 23/12/2026; solo muestra fichas ofertadas, sin entrar con clave):
+
+| Marca / ficha | Estado | Proveedores que ofertan | Órdenes | Última |
+|---|---|---|---|---|
+| DELISOYA 1 L (DELI20221202) | Ofertada | 33 | 21 | 15/12/2026 |
+| DELISOYA 20 L (DELI20221205) | Ofertada | 37 | 8 | 05/08/2026 |
+| DELISOYA 5 L (DELI20221203) | Ofertada | 36 | 3 | 07/12/2026 |
+| DELISOYA 900 ml (DELI20221201) | Ofertada | 34 | 2 | 13/10/2026 |
+| DELISOYA 18 L (DELI20221204) | Ofertada | 35 | 0 | — |
+| SRB neumático 295/80 R22.5 | Ofertada | 12 | 0 | — |
+| UNIVERSAL COLORS (3 fichas pintura arquitectónica) | Ofertada | 17 c/u | 0 | — |
+| MOBIS, SQP-MIKROVAL, PALMA REAL, CAMPECHANO | **No aparecen** en el visor | — | — | — |
+
+- **Corrección:** todas las fichas DELISOYA superan con creces las 3 ofertas. 5 L y 900 ml **no** están en riesgo por ofertas. El único punto dudoso es el **18 L** (sin órdenes; depende de si tuvo proformas).
+- "MOBISEAT" que aparece en sillas es otra marca, no MOBIS. Las 22 fichas MOBIS no figuran como ofertadas en el visor público (revisar en la plataforma).
+- El visor no muestra los nombres de los proveedores, solo cuántos ofertan; los nombres se ven dentro de la plataforma con usuario.
+- Referencia de mercado: DEL CIELO tiene 13–17 proveedores por ficha y sigue vendiendo (5 L: 8 órdenes, última 17/12; 900 ml: 6, última 18/12).
