@@ -342,3 +342,5 @@ Impacto estimado:
 - El filtro que falta es **3 ofertas vigentes**. El maestro no lo muestra; se ve en la plataforma. Por lo vendido: 1 L y 20 L parecen seguros; **5 L y 900 ml dependen de que haya 3 distribuidores ofertando**; **18 L en riesgo** por no tener órdenes.
 - Corrección: el 5 L DELISOYA no vende mucho por sí mismo; vende el 5 L de PALMA REAL (21 órdenes) y DEL CIELO (7).
 
+
+**24/12/2026 – PALMA REAL frente al comunicado del 21/12:** en el maestro tiene muchas ventas en 12 meses (1 L: 114 órdenes, 18 proveedores, S/ 1.10 M; 5 L: 21 órdenes, 5 proveedores, S/ 1.74 M; última orden 12/11/2026). Pero sus fichas fueron **retiradas el 09/11/2026**, así que no tienen ofertas vigentes. Además, Agroindustrias no tiene Acuerdo de Adhesión, y la acreditación y el registro de fichas de aceite están suspendidos hasta el 31/01/2027. **No entraría automáticamente a la extensión del 01/02/2027.** Para volver necesita Acuerdo de Adhesión + fichas registradas o actualizadas con el HACCP R.D. 8629-2025; lo más probable es que sea desde febrero y con la demora habitual de PERÚ COMPRAS. Ventana para DELISOYA: enero–marzo (Marina de Guerra compra en febrero).
