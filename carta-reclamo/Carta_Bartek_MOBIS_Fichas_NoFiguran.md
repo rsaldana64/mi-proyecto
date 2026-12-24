@@ -1,6 +1,6 @@
-Lima, 24 de diciembre de 2026
+Lima, 23 de diciembre de 2026
 
-**CARTA N.° 24122026-1-SERVICIOS BARTEK E.I.R.L.**
+**CARTA N.° 23122026-1-SERVICIOS BARTEK E.I.R.L.**
 
 Señor
 **NEAL MARTÍN MAURA GONZALES**
@@ -9,45 +9,59 @@ Central de Compras Públicas – **PERÚ COMPRAS**
 Av. República de Panamá N.° 3629, San Isidro, Lima
 Presente.–
 
-**ASUNTO:** Se informa que las 22 Fichas-producto de la marca **MOBIS** (EXT-CE-2025-11 Mobiliario en General) ya no figuran en la Plataforma de los Catálogos Electrónicos y se solicita su restitución o, en su caso, la notificación del acto correspondiente.
+**ASUNTO:** Se informa que las 22 Fichas-producto de la marca **MOBIS** (EXT-CE-2025-11 Mobiliario en General), confirmadas como OFERTADAS por su Dirección el 16/12/2026, ya no figuran en la Plataforma de los Catálogos Electrónicos, sin acto notificado; y se solicita su restitución inmediata.
 
 **REFERENCIAS:**
 
-a) Oficio N.° 009196-2026-PERÚ COMPRAS-DCEME, del 16 de diciembre de 2026 (Expediente N.° 2026-0009198).
-b) Acuerdo de Adhesión de SERVICIOS BARTEK E.I.R.L., formalizado el 20 de noviembre de 2026.
-c) Comunicado de PERÚ COMPRAS "Optimización de los Catálogos Electrónicos de Acuerdos Marco de bienes", del 21 de diciembre de 2026.
+a) Oficio N.° 009196-2026-PERÚ COMPRAS-DCEME, del 16/12/2026, notificado el 18/12/2026 (Expediente N.° 2026-0009198).
+b) Acuerdo de Adhesión de SERVICIOS BARTEK E.I.R.L., formalizado el 20/11/2026.
+c) Reclamo en el Libro de Reclamaciones código pp4c2lqjm; Carta N.° 16102026-1-SERVICIOS BARTEK E.I.R.L.; Queja Expediente N.° 2026-0009479.
+d) Comunicado de PERÚ COMPRAS "Optimización de los Catálogos Electrónicos de Acuerdos Marco de bienes", del 21/12/2026.
 
 ---
 
 De nuestra consideración:
 
-**SERVICIOS BARTEK E.I.R.L.**, con RUC N.° **20610900551**, representada por su Gerente, **FAVIOLA MATILDE ORIHUELA PIMENTEL**, identificada con DNI N.° **10790531**, se dirige a su Dirección para informarle, con preocupación, de una situación que afecta a nuestra representada y que creemos puede deberse a un error de la plataforma.
+**SERVICIOS BARTEK E.I.R.L.**, con RUC N.° **20610900551**, representada por su Gerente, **FAVIOLA MATILDE ORIHUELA PIMENTEL**, identificada con DNI N.° **10790531**, se dirige a su Dirección, con el debido respeto y con verdadera preocupación, para informarle que, **por tercera vez**, nuestras fichas MOBIS han dejado de estar disponibles por causas ajenas a nuestra empresa.
 
-## 1. LO QUE NOS INFORMÓ SU DIRECCIÓN
+## 1. LOS HECHOS
 
-Mediante el Oficio de la referencia a), del **16 de diciembre de 2026**, su Dirección nos informó que las **22 Fichas-producto de la marca MOBIS** fueron migradas al Acuerdo Marco **EXT-CE-2025-11 Mobiliario en General** el 21 de noviembre de 2025 y que a esa fecha se encontraban en estado **OFERTADA**. También nos precisó que no existió un acto individual que las deshabilitara y que, formalizado nuestro Acuerdo de Adhesión, quedaron habilitadas. Agradecemos esa respuesta.
+**1.1. Primer bloqueo (hasta noviembre de 2026).** Pese a estar acreditados como representantes de la marca MOBIS desde el 10/06/2025 y a tener 22 fichas en estado OFERTADO, los proveedores no podían ofertarlas. Tuvimos que presentar un reclamo, una carta y una queja (referencia c). La causa, según su Dirección, era el Acuerdo de Adhesión pendiente de formalizar por PERÚ COMPRAS, que se formalizó recién el **20/11/2026**.
 
-## 2. LO QUE OCURRE HOY
+**1.2. Segundo bloqueo (noviembre de 2026).** Formalizado el acuerdo, el listado oficial de Acuerdos de Adhesión del 25 y 26/11/2026 mostraba a nuestra empresa **solo con la marca DELISOYA**, sin MOBIS. Se corrigió recién el **01/12/2026**, tras nuestras comunicaciones.
 
-El **23 de diciembre de 2026**, entre las 20:29 y las 20:31 horas, al ingresar a la Plataforma de los Catálogos Electrónicos con nuestro usuario (**bartek.01**, perfil REPMARCA), verificamos que:
+**1.3. Confirmación de su Dirección (16/12/2026).** Mediante el Oficio de la referencia a), su Dirección nos informó que las 22 fichas MOBIS **se encontraban en estado OFERTADA** en el EXT-CE-2025-11, que **no existió ningún acto individual** que las deshabilitara y que quedaron habilitadas al formalizarse el acuerdo.
 
-- En el Acuerdo Marco **EXT-CE-2025-11**, catálogo Mobiliario en General, categorías **silla giratoria** y **silla fija**, con el filtro de estado **"TODOS"**, el sistema muestra: **"No se encontraron registros"**.
+**1.4. Tercer bloqueo (23/12/2026).** Siete días después de ese Oficio, el **23/12/2026**, entre las 20:29 y las 20:31 horas, al ingresar a la Plataforma con nuestro usuario (**bartek.01**, perfil REPMARCA) verificamos que:
+
+- En el EXT-CE-2025-11, categorías **silla giratoria** y **silla fija**, con el filtro de estado **"TODOS"**, el sistema muestra: **"No se encontraron registros"**.
 - En la opción **"Productos Inactivos"** tampoco figura ninguna ficha.
-- En el **Visor público de Fichas-producto** de PERÚ COMPRAS tampoco aparecen fichas de la marca MOBIS.
+- En el **Visor público de Fichas-producto** de PERÚ COMPRAS no aparece ninguna ficha MOBIS, mientras que nuestras fichas de las marcas DELISOYA y SRB, que dependen del mismo Acuerdo de Adhesión, **sí figuran como OFERTADAS**.
 
-Es decir, siete días después del Oficio de la referencia a), nuestras fichas **no figuran ni como ofertadas ni como inactivas**. No hemos recibido ninguna notificación que explique este cambio.
+Nuestras fichas MOBIS **no figuran ni como ofertadas, ni como suspendidas, ni como inactivas**. Hasta la fecha **no hemos recibido ninguna notificación** de PERÚ COMPRAS que explique este cambio.
 
-Entendemos que el Comunicado de la referencia c) está referido a la extensión de vigencia de los Acuerdos Marco a partir del 1 de febrero de 2027. Sin embargo, no nos queda claro si alcanza al EXT-CE-2025-11 ni si justifica que las fichas dejen de figurar incluso como inactivas, sin un acto notificado.
+## 2. POR QUÉ CONSIDERAMOS QUE ESTA SITUACIÓN DEBE CORREGIRSE
+
+**2.1. No hay acto notificado.** Retirar o excluir fichas de un representante acreditado afecta sus derechos y, por ello, requiere un acto administrativo **motivado y notificado**, que solo surte efectos desde su notificación (artículos 3, 6 y 16 del TUO de la Ley N.° 27444). No hemos sido notificados de ningún acto.
+
+**2.2. No se siguió el procedimiento previsto.** El numeral 8.7 de la Directiva N.° 004-2023-PERÚ COMPRAS establece que, ante un presunto incumplimiento de un representante de marca, se le comunica y se le otorga un plazo para sus descargos antes de adoptar cualquier medida. Así lo ha hecho su Dirección en otros casos (por ejemplo, Oficio N.° 007620-2026-PERÚ COMPRAS-DCEME, con cinco días hábiles para descargos). Con nuestra empresa no se siguió ese procedimiento, ni se nos imputó incumplimiento alguno.
+
+**2.3. Contradice lo que su Dirección nos informó.** Por el principio de **predictibilidad o de confianza legítima** (numeral 1.15 del artículo IV del Título Preliminar del TUO de la Ley N.° 27444), los administrados pueden confiar en lo que la entidad les informa. Su Dirección nos confirmó por escrito, el 16/12/2026, que las fichas estaban ofertadas. Siete días después desaparecieron sin explicación.
+
+**2.4. El Comunicado del 21/12/2026 no lo explica.** Según entendemos, ese Comunicado está referido a la **extensión de vigencia** de los Catálogos a partir del **1 de febrero de 2027**. Sus efectos, por lo tanto, no deberían adelantarse al 23/12/2026. Además, no queda claro que alcance al EXT-CE-2025-11 ni que permita eliminar fichas sin dejar registro de ellas, siquiera como inactivas.
+
+**2.5. Trato desigual y perjuicio.** Nuestras otras marcas, sujetas al mismo Acuerdo de Adhesión, siguen ofertadas. Las fichas MOBIS, en cambio, llevan más de un año sin poder ofertarse con normalidad, lo que afecta los principios de **libertad de concurrencia, igualdad de trato y transparencia** de la Ley N.° 32069 y causa un perjuicio económico a nuestra empresa y a los proveedores que trabajan con la marca.
 
 ## 3. LO QUE SOLICITAMOS
 
-Con el ánimo de colaborar y de resolver esta situación a la brevedad, solicitamos respetuosamente a su Dirección:
+Con el ánimo de resolver esta situación de manera colaborativa, solicitamos respetuosamente a su Dirección:
 
-1. **Verificar el estado** de las 22 Fichas-producto de la marca MOBIS en la Plataforma y, si se trata de un error, **restituirlas** en el estado OFERTADA que tenían al 16 de diciembre de 2026.
-2. Si hubo una decisión de su Dirección, **notificarnos el acto** que la dispuso, con su **motivo y sustento normativo**, para conocerlo y, de ser el caso, ejercer nuestro derecho de defensa conforme al TUO de la Ley N.° 27444.
-3. **Informarnos** si estas fichas formarán parte de la extensión de vigencia del Catálogo y, de no ser así, qué debe hacer nuestra representada para que vuelvan a estar disponibles para los proveedores.
+1. **Restituir de inmediato** las 22 Fichas-producto de la marca MOBIS en el estado OFERTADA que tenían al 16/12/2026, si se trata de un error de la plataforma.
+2. Si hubo una decisión de su Dirección, **notificarnos el acto** que la dispuso, con su **motivo y sustento normativo**, y la **fecha** en que se ejecutó, para ejercer nuestro derecho de defensa.
+3. **Remitirnos el historial de estados** de las 22 fichas en la Plataforma (fechas y usuario de cada cambio), conforme al artículo 66 del TUO de la Ley N.° 27444.
+4. **Confirmarnos** si estas fichas formarán parte de la extensión de vigencia del Catálogo y, de no ser así, qué debe hacer nuestra representada para que vuelvan a estar disponibles para los proveedores.
 
-Agradecemos su atención en el plazo previsto en el TUO de la Ley N.° 27444 y quedamos a su disposición para cualquier coordinación.
+Agradeceremos su respuesta dentro del plazo legal. De no recibirla, nos veremos en la necesidad de recurrir a la Jefatura de PERÚ COMPRAS mediante queja por defecto de tramitación (artículo 169 del TUO de la Ley N.° 27444) y de informar al Órgano de Control Institucional, como lo hicimos anteriormente. Confiamos en que no será necesario.
 
 **ANEXOS:**
 
