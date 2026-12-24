@@ -106,4 +106,8 @@ Correo: serviciosbartek@gmail.com
 
 **e) Visor público de Fichas-producto – búsqueda "Mobis" (21:54 h):** "No se han encontrado Fichas-producto".
 
-![](anexos_mobis/Captura_23122026_VisorPublico_Mobis.jpg){height=21cm}
+![](anexos_mobis/Captura_23122026_VisorPublico_Mobis.jpg){height=10cm}
+
+**f) Visor público de Fichas-producto en computadora – búsqueda "MOBIS" (22:02 h):** "No se han encontrado Fichas-producto".
+
+![](anexos_mobis/Captura_23122026_VisorPublico_Mobis_PC.png){width=16cm}
