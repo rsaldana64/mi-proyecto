@@ -630,3 +630,41 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Sin alertas en rojo.**
+
+---
+
+## Revisión 2026-12-28 (automática)
+
+**Búsquedas (desde 27/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo nuevo del 28/12: 4 correos de oportunidades@oece.gob.pe. Los demás ya estaban anotados el 26 y 27/12.
+- Extra (remitente, destinatario o texto con esos dominios, en las 7 cuentas) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos de empresas por correo: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 28/12 (17 procesos para serviciosbartek@gmail.com y 2 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Comunicados web: revisados hasta 28/12/2026.** (PERÚ COMPRAS y OECE)
+
+| Fecha | Comunicado | A quién afecta | ¿Exige algo? |
+|---|---|---|---|
+| 21/12/2026, 9:02 p. m. | 📌 **PERÚ COMPRAS, Comunicado N.° 79-2026, "Optimización de los Catálogos Electrónicos de Acuerdos Marco de bienes"** (gob.pe/institucion/perucompras/noticias/1491046). Prepara la extensión de vigencia desde el **01/02/2027**: (a) continúan las fichas **proformadas en los últimos 12 meses** y con **3 ofertas vigentes o más**; (b) se excluyen las fichas de categorías sin pluralidad de marcas; (c) se suspende hasta el **31/01/2027** el registro de fichas nuevas también en EXT-CE-2024-2, 14, 17 y **18**, que el 20/11 eran las excepciones | **Bartek:** DELISOYA (EXT-CE-2024-18) no puede registrar fichas nuevas hasta el 31/01/2027; SRB y DELISOYA 18 L, en riesgo por no tener órdenes (falta ver si tuvieron proformas); SQP-MIKROVAL (EXT-CE-2024-3), en riesgo. MOBIS (EXT-CE-2025-11): no está claro si le alcanza. **ABS:** CAMPECHANO no podría registrar fichas antes de febrero. **Cassarino:** UNIVERSAL COLORS, en riesgo si no tuvo proformas | No exige respuesta. Verificar proformas y ofertas vigentes de cada ficha antes del 31/01/2027. Consultas: informes@perucompras.gob.pe |
+| 24/12/2026 | OECE: soporte técnico del SEACE con horario especial el 29, 30 y 31/12, de 8:30 a. m. a 11:00 p. m. | Todas, si usan el SEACE esos días | No |
+
+- El comunicado N.° 79 ya fue analizado el 24/12 en el chat de cartas (bitácora de gestiones, rama `claude/carta-reclamo-compras-6lyf2y`); de ahí salen los catálogos y los riesgos por ficha. Se publicó después de la revisión web del 21/12, por eso recién se anota aquí.
+- **Corrección a la nota del 18/12 sobre ABS:** la opción de presentar ya una solicitud de acreditación nueva para CAMPECHANO no es viable por ahora. Según la bitácora de gestiones, la suspensión de acreditaciones del 20/11 no tenía excepciones (estas eran solo para fichas nuevas), y ahora las fichas del EXT-CE-2024-18 también están suspendidas. La solicitud nueva iría desde febrero de 2027; hasta entonces, la vía abierta es la apelación (hasta el 11/01/2027).
+- Se ignoró la nota de prensa sobre hemodiálisis (23/12).
+
+**Reenvíos:** siguen sin llegar correos reenviados de prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos (ninguno de los que tienen plazo ha vencido):**
+- 🔴 Bartek – SQP-MIKROVAL: las 3 fichas observadas (2007274, 2298513 y 2298514) se subsanan hasta el **jueves 31/12/2026** (quedan 3 días hábiles después de hoy: 29, 30 y 31/12), si la plataforma lo permite. En el correo no hay respuesta a la consulta del 01/12 sobre si la suspensión alcanza a la subsanación.
+- Protección Regional – devolución de garantía IM-CE-2020-10: el periodo estimado del abono termina el **miércoles 30/12/2026**. Revisar la cuenta. Si ese día no llegó, consultar a informes@perucompras.gob.pe. No es un plazo nuestro.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027). La carta se hace en el chat "Perú Compras y cartas".
+- Bartek – MOBIS: esperar respuesta al expediente 2026-0011551. El punto (d) del Oficio 009196-2026 (fichas de otras marcas) sigue por decidir, sin plazo.
+- Cassarino – Oficio 009314-2026: verificar el estado de las 4 fichas de UNIVERSAL COLORS. Pintura vial: documentación hasta el 04/06/2027.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Alertas en rojo: 1** (Bartek – SQP-MIKROVAL, 31/12/2026).
