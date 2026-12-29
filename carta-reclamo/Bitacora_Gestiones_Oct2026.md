@@ -379,3 +379,14 @@ Impacto estimado:
 - **Cassarino:** UNIVERSAL COLORS en sus 3 categorías.
 - **No figuran:** Agroindustrias Integradas (PALMA REAL), DEL CIELO, CAMPECHANO (ABS), Importadora DAXSA.
 - **DEL CIELO (24/12):** no figura en el listado con ninguna variante del nombre. En aceite vegetal solo figuran 7 marcas: 369 CALIDAD X 3 y SUPREMIO MIKUY (Multilimp), CERRO GRANDE (Almacenera Mercantil), DELISOYA (Bartek), DOÑA VILLA (Fonsecacorp), NUTREVIDA (Forima) y SABORES DEL CAMPO (Cyam). Aun así, en el visor sus fichas siguen **OFERTADAS y vendiendo** (5 L: última orden 17/12; 900 ml: 18/12). **Contradicción:** según el Oficio 9196 (c), las fichas MOBIS no se podían ofertar justamente por no tener Acuerdo de Adhesión formalizado. Posible argumento de trato desigual, a usar si el usuario lo decide (no se incluyó en la carta MOBIS por indicación suya).
+
+## BARTEK – Municipalidad Distrital de San Jerónimo (Cusco): resolución de la OC 1460-2025
+
+**28/12/2026 (18:52 h) – CARTA N.° 0342-2026-MCCA-OGA-MDSJ** (copia en `bartek_san_jeronimo/`). Comunica la **RESOLUCIÓN TOTAL** de la Orden de Compra N.° 1460-2025 (**OCAM-2025-300687-214-1**), neumáticos para compactadoras de residuos sólidos, **S/ 29,880.62**.
+- OC notificada el 23/12/2025; plazo de entrega de 7 días calendario, vencido el 29/12/2025.
+- Informe N.° 000503-2026-MDSJ/SGRS (10/08/2026): el área usuaria afirma que Bartek **no entregó** y recomienda acudir al OSCE "u otras".
+- Informe N.° 001395-2026-MDSJ/OA (28/12/2026): penalidad diaria S/ 1,067.165; se alcanzó el **tope del 10 % (S/ 2,988.06) al 31/12/2025**.
+- Base legal citada: literal b) del num. 68.1 del art. 68 de la Ley 32069 y num. 122.2 del art. 122 del Reglamento (D.S. 009-2025-EF); resolución sin apercibimiento previo por penalidad máxima.
+- **Riesgos:** (1) si la resolución queda consentida, la entidad puede comunicarla al Tribunal de Contrataciones para un procedimiento sancionador (inhabilitación temporal); (2) posible efecto en el Catálogo Electrónico; (3) cobro de la penalidad.
+- **Plazo para cuestionarla (conciliación o arbitraje): en general 30 días hábiles desde la notificación; estimado ~09–10/02/2027 (confirmar con la norma vigente).**
+- **Pendiente:** el usuario debe explicar qué pasó con esa orden (¿se aceptó?, ¿se entregó algo?, ¿hubo comunicaciones con la municipalidad?).
