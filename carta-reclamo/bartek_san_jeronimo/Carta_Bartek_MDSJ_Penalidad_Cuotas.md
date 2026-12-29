@@ -1,6 +1,6 @@
-Lima, 29 de diciembre de 2026
+Lima, 30 de diciembre de 2026
 
-**CARTA N.° 29122026-1-SERVICIOS BARTEK E.I.R.L.**
+**CARTA N.° 30122026-1-SERVICIOS BARTEK E.I.R.L.**
 
 Señora
 **MARUJA CCOHUANQUI AUCCATINCO**
