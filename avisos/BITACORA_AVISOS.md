@@ -696,3 +696,31 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Alertas en rojo: 1** (Bartek – SQP-MIKROVAL, 31/12/2026).
+
+---
+
+## Revisión 2026-12-30 (automática)
+
+**Búsquedas (desde 29/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo nuevo del 30/12: 4 correos de oportunidades@oece.gob.pe. Los demás ya estaban anotados el 28 y 29/12.
+- Extra (remitente, destinatario o texto con esos dominios, en las 7 cuentas) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA.
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 30/12 (14 procesos para serviciosbartek@gmail.com y 1 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** siguen sin llegar correos reenviados de prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes abiertos:**
+- 🔴 Bartek – SQP-MIKROVAL: las 3 fichas observadas (2007274, 2298513 y 2298514) se subsanan hasta **mañana, jueves 31/12/2026** (quedan 2 días hábiles contando hoy), si la plataforma lo permite. En el correo no hay respuesta a la consulta del 01/12 sobre si la suspensión alcanza a la subsanación.
+- Protección Regional – devolución de garantía IM-CE-2020-10: el periodo estimado del abono **termina hoy, 30/12/2026**. Revisar la cuenta. Si no llegó, consultar a informes@perucompras.gob.pe. No es un plazo nuestro, y la fecha es estimada.
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026 (hasta el lunes 11/01/2027). La carta se hace en el chat "Perú Compras y cartas".
+- Bartek – Municipalidad de San Jerónimo (OC 1460-2025): según la bitácora de gestiones (rama `claude/carta-reclamo-compras-6lyf2y`), la reconsideración ya se presentó hoy 30/12, registro 2026-0028581. Esperar respuesta. Se vigila si el Tribunal de Contrataciones (OECE) notifica algo.
+- Bartek – MOBIS: sin respuesta al expediente 2026-0011551. Según la misma bitácora, se planea reiterar el 05/01/2027. El punto (d) del Oficio 009196-2026 (fichas de otras marcas) sigue por decidir, sin plazo.
+- Cassarino – Oficio 009314-2026: verificar el estado de las 4 fichas de UNIVERSAL COLORS. Pintura vial: documentación hasta el 04/06/2027.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Alertas en rojo: 1** (Bartek – SQP-MIKROVAL, 31/12/2026).
