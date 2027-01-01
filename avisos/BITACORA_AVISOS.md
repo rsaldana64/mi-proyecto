@@ -754,3 +754,36 @@ Se ignoraron capacitaciones, convenios y notas de prensa (incluida la de cobranz
 - comercial@prismasolucion.com: no llegó nada que confirme la empresa.
 
 **Alertas en rojo: 1** (Bartek – SQP-MIKROVAL, vence hoy 31/12/2026).
+
+
+---
+
+## Revisión 2027-01-01 (automática)
+
+**Búsquedas (desde 31/12/2026):**
+- Fija (perucompras, seace, oece, munlima, sunat) → 1 hilo nuevo del 01/01: 4 correos de oportunidades@oece.gob.pe. Los demás ya estaban anotados el 30 y 31/12.
+- Extra (remitente o destinatario de las 7 cuentas, y texto con esos dominios) → el mismo hilo; nada más.
+- 2-B (munitrujillo, defensoria) → nada nuevo.
+- Otros dominios gob.pe → nada.
+
+**Avisos de empresas: ninguno.** Nada de SUNAT para Bartek, ABS ni PRISMA. Hoy es feriado (Año Nuevo).
+
+**Descartado (ventas):** 4 correos OECE "Notificaciones de Oportunidades de Negocio" del 01/01 (15 procesos para serviciosbartek@gmail.com y 2 para licitaciones@forestalesdaxsa.com.pe). Son convocatorias.
+
+**Reenvíos:** siguen sin llegar correos reenviados de prismasac10, rsa64@hotmail.com y comercial@prismasolucion.com. Las marcas "Pendiente de configurar el reenvío" no cambian.
+
+**Pendientes cuya fecha ya pasó:**
+- Bartek – SQP-MIKROVAL: el periodo para subsanar las 3 fichas observadas (2007274, 2298513 y 2298514) **terminó ayer, 31/12/2026**. En este Gmail no hay constancia de si se subsanaron, ni respuesta a la consulta del 01/12. Falta que el usuario confirme. Si no se pudo, puede hacer falta una carta (chat "Perú Compras y cartas").
+- Protección Regional – devolución de garantía IM-CE-2020-10: el periodo estimado del abono terminó el 30/12/2026. No hay constancia del abono en el correo (tampoco hay reenvío comprobado de las cuentas de PRISMA). Revisar la cuenta y, si no llegó, consultar a informes@perucompras.gob.pe. La fecha es estimada y no es un plazo nuestro.
+
+**Pendientes abiertos:**
+- ABS – CAMPECHANO: decidir si se apela la RD 067-2026, hasta el **lunes 11/01/2027** (quedan 6 días hábiles: 4, 5, 6, 7, 8 y 11/01). Lo más seguro es presentarla a más tardar el jueves 07/01, porque la bitácora de gestiones calcula 07 u 08/01. La carta se hace en el chat "Perú Compras y cartas".
+- ABS – Huacho: según la bitácora de gestiones, la Carta 04012027-1 a la nueva gestión municipal se envía el lunes 04/01/2027 por mesa de partes.
+- Bartek – MOBIS: sin respuesta al expediente 2026-0011551; se reiterará el 05/01/2027. El punto (d) del Oficio 009196-2026 sigue por decidir, sin plazo.
+- Bartek – Municipalidad de San Jerónimo (OC 1460-2025): reconsideración presentada el 30/12, registro 2026-0028581. Sin respuesta en este Gmail. Se vigila si el Tribunal de Contrataciones (OECE) notifica algo.
+- Cassarino – Oficio 009314-2026: verificar el estado de las 4 fichas de UNIVERSAL COLORS. Pintura vial: documentación hasta el 04/06/2027.
+- DAXSA/Forestales – expedientes 2026-0008966 y 2026-0009505 (PERÚ COMPRAS): siguen sin respuesta. Por la suspensión del 20/11, la acreditación no avanzará antes del 31/01/2027.
+- Defensoría (ingreso 0092026002387, Oficina Defensorial de La Libertad) y Trujillo (Exp. 60699-2026-MPT-1): sin respuesta de fondo.
+- comercial@prismasolucion.com: no llegó nada que confirme la empresa.
+
+**Sin alertas en rojo.**
